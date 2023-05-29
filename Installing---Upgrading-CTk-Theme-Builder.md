@@ -1,5 +1,3 @@
-# CTk Theme Builder Deployment
-
 ## Requirements
 
 You must have Python installed. The recommended version of Python is 3.10, although anything above Python 3.8 should suffice. 
