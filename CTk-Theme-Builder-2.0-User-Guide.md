@@ -7,7 +7,7 @@ There are two main windows, the *Control Panel* and the *Preview Panel*. There a
 ![CTkThemeBuilder-about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/50cdd79a-1216-431c-a107-f40c2fe044f6)
 
 
-The job of the *Control Panel* is to present the controls, giving you the means to create and manage the appearance of your theme. 
+The job of the *Control Panel* is to present necessary interface controls, giving you the means to create and manage the appearance of your theme. 
 
 The *Preview Panel* appears when a theme has been opened and remains when you switch from one theme to another. Once opened the *Preview Panel* only closes, when you *Quit* via the *Control Panel*.
 
