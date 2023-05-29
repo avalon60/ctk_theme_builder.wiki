@@ -1,1 +1,1 @@
-Welcome to the ctk_theme_builder wiki!
+Welcome to the CTk Theme Builder wiki!
