@@ -151,7 +151,7 @@ The entries we see under *Widget Geometry* are buttons which allow you to define
 
 The area immediately below *widget Geometry* is the *Theme Palette*. This is basically a holding space for your common theme colours.
 
-Finally the Colour Mappings region is where you assign colour properties to the CustomTkinter widget properties.
+Finally the Colour Mappings region is where you assign colours to CustomTkinter widget properties.
 
 We will go into detail, on these various regions, in the subsequent sections.
 
