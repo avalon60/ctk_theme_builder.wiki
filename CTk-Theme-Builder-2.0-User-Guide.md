@@ -15,7 +15,7 @@ There are two main windows, the *Control Panel* and the *Preview Panel*. There a
 
 The job of the *Control Panel* is to present necessary interface controls, giving you the means to create and manage the appearance of your theme. 
 
-The *Preview Panel* appears when a theme has been opened and remains when you switch from one theme to another. Once opened the *Preview Panel* only closes, when you *Quit* via the *Control Panel*.
+The *Preview Panel* appears when a theme has been opened and then remains when for the duration of the session. Once opened the *Preview Panel* only closes, when you *Quit* via the *Control Panel*.
 
 ### Window Positions
 Whenever you drag and release a window into a new location of your display, CTk Theme Builder keeps track of where you place it. So for example you may choose to have the *Preview Panel* on the left and the *Control Panel* to the right of it. When you quit the application, it saves the settings, and will subsequently restore the window positions when CTk Theme Builder next starts up.
