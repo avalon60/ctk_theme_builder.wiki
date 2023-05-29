@@ -1,5 +1,5 @@
 
-# CTk Theme Builder v2.0 - Introduction
+# Introduction
 
 *A thank-you to my ever patient, ever loving, beautiful wife, who has let me hide in my office and beaver away at this project, for many an hour.*
 
