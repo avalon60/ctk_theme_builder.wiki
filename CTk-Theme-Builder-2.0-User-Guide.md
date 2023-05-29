@@ -66,6 +66,8 @@ The preferences screen will appear something like this:
 
 ![preferences](https://github.com/avalon60/ctk_theme_builder/assets/89534395/fbe5926c-919c-4d1e-98be-7af54e91a1a8)
 
+When you start CTk Theme Builder for the very first time, the theme will be set to _GreyGhost_, as we see in the above image.
+
 For new installations, the Preferences dialogue should be the first Port of call.
 
 ### Author
