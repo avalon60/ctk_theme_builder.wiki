@@ -82,7 +82,7 @@ For a new installation the Author defaults to the user id that you are logged in
 
 ### Control Panel Theme
 
-For a new installation the Author defaults to the GreyGhost theme. If you are not comfortable with this theme, there are a number to choose from. Please be aware that after saving you preferences, the new theme will not come into effect until you re-launch CTk Theme Builder.
+For a new installation the application defaults to using the GreyGhost theme. If you are not comfortable with this theme, there are a number to choose from. Please be aware that after saving you preferences, the new theme will not come into effect until you re-launch CTk Theme Builder.
 
 ### Appearance Mode
 
