@@ -128,6 +128,251 @@ This setting allows you to tune the behaviour of the colours generated in the Co
 ### Themes Location
 The default folder for storing your themes, is the ctk\_theme\_builder/user_themes folder. However you can elect to change this by clicking the Themes Folder icon. This will allow you to navigate to, and select an alternative location.
 
-NOTE: If you change the theme location at any time, you will need manually copy / paste your themes from the old location, as required.
+NOTE: If you change the theme location at any time, you will need manually copy / paste your themes from the old location, as required.  
 
 
+# Control Panel
+
+![control-panel2](https://github.com/avalon60/ctk_theme_builder/assets/89534395/04ea2241-2467-4fb1-8ab2-3fbdcffa9856)
+
+Here we see the Control Panel. This is where the real work goes on. 
+
+The Main Controls are accessed via selections and buttons on the left hand side. 
+
+The entries we see under *Widget Geometry* are buttons which allow you to define the respective, non-colour, widget properties.
+
+The area immediately below *widget Geometry* is the *Theme Palette*. This is basically a holding space for your common theme colours.
+
+Finally the Colour Mappings region is where you assign colour properties to the CustomTkinter widget properties.
+
+We will go into detail, on these various regions, in the subsequent sections.
+
+
+## Main Controls
+#### Select Theme
+This is a drop-down menu which allows you to select a theme, on which to begin work. The list is generated based upon entries in your user theme location (please see the Preferences section).
+
+Note that a "TestCard" theme is automatically included when you install CTk Theme Builder. This intentionally includes some gaudy colours. If you are new to CustomTkinter theme files, you can use this as a scratch theme, to experiment and discover how widget property changes, effect changes in the widget rendering. Be aware that this theme will be overwritten whenever you perform an upgrade to the app.
+
+#### Preview Appearance
+This option allows you to switch the *Preview Panel* (covered in a later section)  between the CustomTkinter *Light* and *Dark* modes. 
+
+This also causes the *Theme Palette* and *Colour Mappings* regions to update, to reflect the colours configured for the selected mode.
+
+#### Top Frame
+The default position for the *Top Frame* is set to enabled. If enabled this renders the Preview Panel, in such as way as to emulate the rendered widgets inside an embedded (top) frame.
+
+When CustomTkinter renders a top frame, it uses the top\_fg\_color property to determine the frame's foreground colour. This is often a contrasting shade (or colour) to the parent frame's fg\_colour.
+
+It's a good idea to toggle this switch, to make sure that your widgets render well, in both modes.
+
+#### Render Disabled
+You should occasionally enable this switch, to see how your widget colours render, when they have been disabled. 
+
+This allows you to ensure that the disabled text colour/shade is discernible against the containing frame's foreground colour.
+
+#### Properties View
+The *Properties View* allows you to control the way widgets (or widget groupings) are presented for selection in the *Filter View* drop-down. There is a *Basic*view as well as a *Categorised* view. See the next section, for more details on these.
+
+#### Filter View
+Depending on the *Properties View* setting, this drop-down menu allows you to control which properties are listed in the *Colour Mappings* region. 
+
+In *Basic* mode, you can select *All*, to render all property widgets, or you can select an individual widget.
+
+In *Categorised* mode, you can also select *All*, or you can select groups of widgets, based on common attribute. For example, all widgets which allow text entry, or which have scrollable components.
+
+
+![categorised_view](https://github.com/avalon60/ctk_theme_builder/assets/89534395/c0f3ca8b-aa76-4999-b189-b49739dd10ce)
+
+In the above image, we have the *Categorised* view selected and we are filtering on widgets with buttons.
+
+#### Refresh Preview
+The *Refresh Preview* button, causes a full reload of the *Preview Panel*. 
+
+This can be useful where you have been changing the state of the widgets in the *Preview Panel*. For example, you may have entered text in a CTkEntry widget and wish to reset its state, such that it re-renders the placeholder text. 
+
+#### Reset Button
+This allows you to roll back any changes to your last *Save*. When this is done, the *Preview Panel* is also flashed back to the reset state. 
+  
+We all make mistakes ;o)
+
+#### New Theme
+As this suggests, this allows you to create a brand new theme. When pressed a pop-up dialogue will be displayed, where you can enter the new theme name.
+
+If you have been working on another theme, and have unsaved changes, a pop-up dialogue will appear, asking you if you wish to discard your changes.
+
+#### Sync Modes
+
+The Sync Modes button, operates against the **displayed** widget colour properties, which you have currently selected via the *Filter View*, and which are rendered in the *Colour Mappings* region. It's effect is to copy the colour properties to the complementary appearance mode. For example, if you have *Dark Mode* selected, the colour properties will be copied over to the *Light Mode* property counter-parts.
+
+Here we see an example, where we have selected the *Categorised* view and filtered based on widgets with borders:  
+  
+![sync-modes](https://github.com/avalon60/ctk_theme_builder/assets/89534395/1d731e2a-f0c6-49d9-a04a-0167d34cbc6a)
+
+We can see from the display, that we are working on the *Dark* appearance mode (Dark Mode button is a lighter colour - enabled). The properties showing are all border properties for various widget types. Using the *Sync Modes* here, would result in the border colours on display, being copied to the *Light* mode properties.
+
+This operation does not include the Theme Palette properties.
+
+#### Sync Palette
+ This behaves in a similar fashion to the *Sync Modes* button, except that is only effects changes to the *Theme Palette* colours.
+ 
+#### Remaining Buttons
+Hopefully you will find the functionality of *Save*, *Save As*, *Delete* and *Quit* somewhat obvious.
+Needless to say, if you have any unsaved changes, you will be prompted with a choice of what you wish to do with them.
+
+## Widget Geometry
+The *Widget Geometry* buttons allow you to target a particular widget type, and adjust its geometry properties (corner radius, border width etc).
+
+![geometry-dialog](https://github.com/avalon60/ctk_theme_builder/assets/89534395/2651f55e-8281-44b8-8c31-f7cf760eb228)
+
+
+To make adjustments,adjust the sliders and the rendered widget will respond, to provide a mini-preview or the effects of your changes.
+
+Depending on the widget type, different property sliders may appear.
+
+When you *Save* your changes, the preview panel will also update any matching widget types.
+
+## Theme Palette
+Depending on your methodology, you might find the *Theme Palette*, more or less useful. It's an area where you can persist colours, whilst switching between *Filter View* selections, as well as between theme maintenance sessions. 
+
+If you are more methodical, you can use it to plan your colours, in order to strive for better consistency. For example, you may want to use the same colour / shade for most of your widget borders. 
+  
+  Be aware that the *Colour Harmonics* dialogue has a *copy to Palette** button. When pressed, this will cause the keystone colour, and the generated base colours, to be copied to the first tiles in the Theme Palette (*Scratch1, Scratch2* etc. up to 4 colours in total, depending on the selected harmony method).
+  
+If you right-click a tile in the *Theme Palette* region, you will be presented with a floating  menu. This will provide options for copying, pasting or various options for adjusting the colour of the selected tile. 
+
+If you don't care for the labels which appear below the Theme Palette tiles, they can be switched off, via the Tools > Preferences menu selection.
+  
+## Colour Mappings Region
+Here is where you target and manage individual widget colour properties. This region reflects the colour properties of the widgets selected via the *Properties View / Filter View* widgets. Depending on your selection, you will see the widget colour properties, for one, several, or all widget types.
+
+As with the *Theme Palette* tiles, floating menus are available, which allow you to perform operations, as we see here:  
+  
+![floating-menu](https://github.com/avalon60/ctk_theme_builder/assets/89534395/8696d5f7-292a-4272-8fed-f506f58878eb)
+
+#### Shade Adjustment Operations  
+The *Lighter Shade/Darker Shade* options, cause incremental adjustments in the shade of the colour, based upon the *Adjust Shade Step*, setting described under user *Preferences*. 
+
+As you can see there are multiplier options, which allow you to magnify the shade step adjustment. 
+
+The *Lighter Shade/Darker Shade* controls maintain the differential between the RGB channels. This means that as soon as one of the channels touches the min or max allowed values (decimal 0, 255), further adjustments have no effect.
+
+![colour-differental-bound](https://github.com/avalon60/ctk_theme_builder/assets/89534395/537b7c7e-3473-43b8-bf82-82ca16df2de5)
+
+So in the colour example above, we can see that the red channel is maxed out (0xff = 255). This would therefore block any Lighter Shade operations from having any effect. This is done, to prevent the colour from mutating.
+
+#### Copying & Pasting Colours
+
+By using the right mouse click, you can also Copy / Paste colours between tiles. 
+
+
+
+# Colour Harmonics
+
+The *Colour Harmonics* panel, becomes available when you open a theme.
+
+The idea behind it, is that you can generate colours, around which you can base a new theme.
+
+
+![harmonics](https://github.com/avalon60/ctk_theme_builder/assets/89534395/26160748-c1c9-4d6c-9829-715522932459)
+
+
+Amongst other functions, right clicking the *Keystone Colour* tile, presents a *Paste* option, allowing you to seed a hex colour code, which is then used to generate complementary colours. The core generated colours are rendered below the Keystone Colour* on the left. 
+
+The tiles to the right are produced by taking the core colours, and copying them to the first row. Theses are then used to produce shade variants, with each successive row being darkened slightly, as you scan down the rows. 
+
+You can of course, copy one of the generated darker shades and paste it to the *Keystone Colour*, causing it to generate another set of shade variants. 
+
+### Method Options
+
+The drop-down menu, below the *Keystone Colour* tile, allows you the choice of a number of harmony methods:
+
+* Analogous (2)
+* Complementary (1)
+* Split-complementary (2)
+* Triadic (2)
+* Tetradic (3)
+
+The numbers in parentheses, indicate the number of generated complementary colours, associated with the method chosen.
+
+You can read more about the methods [here](https://www.oberlo.com/blog/color-combinations-cheat-sheet)
+
+### Copy to Palette
+
+When pressed, the *Copy to Palette* button, causes the *Keystone Colour*, and the generated colours, immediately below it, to be copied to the *Scratch* tiles on the themes Theme Palette display. 
+
+### Tag Keystone
+The *Tag Keystone* button, causes the Keystone colour and the chosen harmony method to be tagged to your theme. If you subsequently open the *Colour Harmonics* panel, for a given theme, the colours will be restored to the same state, as per when they were tagged.  
+
+
+# Preview Panel
+The *Preview Panel* is launched as soon as a theme is opened. This panel listens for instructions, sent by the *Control Panel*, which tell it what widget   properties, to adjust within the display. It's job, is to make the task of maintaining themes as WYSIWYG as possible.
+
+![preview-panel](https://github.com/avalon60/ctk_theme_builder/assets/89534395/f785217f-4a12-4a27-a4fd-634a8264c9ee)
+
+
+Whenever you change a widget property, whether that be a colour property or a property relating to the widget's geometry, a message is sent to the *Preview Panel*, instructing it as to what needs updating.
+
+The only way to close the *Preview Panel* is via the *Quit* button, on the *Control Panel* interface. Doing so causes a message to be sent, telling it to close down.
+
+Please refer to *Known Issues & Behaviours* for details on some behaviours of the *Preview Panel*.
+ 
+
+# The About CTk Theme Builder Dialog
+
+![about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/e37d58b7-6e6b-4291-acb5-77d64f22c5d5)
+
+This is accessible, via the Tools menu.  
+
+Aside from a picture of a cute tekno-colour bear, the About dialogue is useful for confirming the versions of CTk Theme Builder & CustomTkinter you are working with. 
+
+If you are creating an issue on GitHub, you should quote the reported versions on the About dialogue.
+
+
+# Known Issues and Behaviours
+
+### CustomtKinter
+
+#### Colour Property Updates
+There are some issues which needed to be worked around, in respect of the *Preview Panel* operations. During release 2.0.0 of CTk Theme Builder, the latest release of CustomTkinter was 5.1.3. This had several associated issues:  
+  
+1. CTk 5.1.2 CTkCheckBox.configure(text\_color\_disabled=...) causes exception [#1591](https://github.com/TomSchimansky/CustomTkinter/issues/1591)
+2. CTk 5.1.2: Omission: Theme JSON property checkmark\_color of CTkCheckBox has no configure option [#1586](https://github.com/TomSchimansky/CustomTkinter/issues/1586)
+3. CTk 5.1.2: CTkSegmentedButton property setting issues [#1562](https://github.com/TomSchimansky/CustomTkinter/issues/1562)
+4. CTk 5.1.2: CTkOptionMenu.configure(text\_color\_disabled=...) raises exception [#1559](https://github.com/TomSchimansky/CustomTkinter/issues/1559)
+5.  CTk 5.1.2: Disabling CTkLabel - no text_color_disabled property (Regression) [#1557](https://github.com/TomSchimansky/CustomTkinter/issues/1557)
+
+CTk Theme Builder has a safety mechanism, allowing it to avoid most of these issues. It does this by taking a less surgical approach to updating the *Preview Panel*. Rather than updating at the widget level, a full top level refresh is performed, tearing down the frames and rebuilding the widgets within the top level. This is not as elegant as the default behaviour, but it does allow you to get on with the task at hand. If / when these issues are discovered to have been fixed, the Preview Panel will be updated accordingly.
+
+In respect of number 5, the *Preview Panel* is unable to compensate, as it has no underlying property to work with. The disabled text colour of a CTkLabel, appears to be decided upon by Tkinter, as though we had rendered a tkinter.Label widget.
+
+#### DropdownMenu
+
+In addition,there is the *DropdownMenu* theme property to consider. You can perhaps think of this as a sub-component, used by *CTkComboBox* and *CTkOptionMenu*. The bottom line is that it is not a widget in its own right. This means that to effect any changes made to it in the *Control Panel*, we currently perform a similar action, to that described above - tearing down and rebuilding the widgets in the *Preview Panel*.
+
+This is possibly something that can be improved in a future version of CTk Theme Builder.
+
+#### Geometry Updates
+
+1.  CTk 5.1.2: CTkSegmentedButton width property seems to have no effect [	#1533](https://github.com/TomSchimansky/CustomTkinter/issues/1533) 
+
+This issue causes the described geometry property to be ignored.
+
+### CTk Theme Builder
+#### Colour Harmonics
+You may encounter a situation where, despite having an open theme, the Colour Harmonics option is greyed out (disabled). this doesn't happen that frequently, but if it does. you can work around this by saving any changes and restarting the app.
+
+As soon as I spot the workflow which causes this I will fix it (it's a difficult one to spot).
+
+#### Listener Timeout
+When this occurs, the *Control Panel* cannot communicate with the *Preview Panel*, leaving it in a "zombie" state. This should be rare, unless you keep attempting to launch the application whilst another instance of it is already running.
+
+Depending on your operating system, this means that you will need to use xkill, Task manager etc,  to kill the panel.
+
+#### Copy / Paste
+Linux users should be aware that by default the clipboard contents are emptied if the application is closed. However, there are tools, such as *Clipboard Manager*, which can prevent this.
+
+#### Floating Menu Colour Adjustments
+By using the right mouse click, you can also Copy / Paste colours between tiles. However for widget properties which have a value set to "transparent", for example CTkLabel > fg_color, this functionality is disabled. In addition the Colour Picker is also disabled.
+
+This will likely be addressed in a future version.
