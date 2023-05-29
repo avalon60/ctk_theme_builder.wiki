@@ -69,10 +69,10 @@ OR
 
 `.\ctk_theme_builder` (Windows)
 
-#### PATH Variable
+### PATH Variable
 If you don't want to include the pathname to the CTk Theme Builder script, you can always change your operating system PATH variable, to include the installation directory.
 
-#### Desktop Launchers
+### Desktop Launchers
 Most operating systems, with a Graphical User Interface, tend to provide a launcher mechanism which can be set up on the desktop. 
 
 For example, you can create a desktop shortcut on Windows, in order to launch the *ctk\_theme\_builder* script, described earlier. Linux ports tend to have similar facilities. 
