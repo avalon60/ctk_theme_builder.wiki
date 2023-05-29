@@ -1,1 +1,21 @@
-Welcome to the ctk_theme_builder wiki!
+# CTk Theme Builder User Guide
+Welcome to the CTk Theme Builder User Guide!
+
+
+<img src="https://github.com/avalon60/ctk_theme_builder/blob/develop/docs/guide.png" width=70%>
+
+
+## Contents
+1. [Deploying / Updating the App](deployment.md)
+2. [Overview](overview.md)
+3. [Menu Options](menus.md)
+4. [Preferences](preferences.md)
+5. [Control Panel](control-panel.md)
+6. [Colour Harmonics](harmonics.md)
+7. [Preview Panel](preview_panel.md)
+8. [About CTk Theme Builder](about.md)
+9. [Known Issues & Behaviours](known_issues.md)
+
+
+
+*A thank-you to my ever patient, ever loving, beautiful wife, who has let me hide in my office and beaver away at this project, for many an hour.*
