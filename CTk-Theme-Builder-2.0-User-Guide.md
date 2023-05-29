@@ -149,6 +149,8 @@ We will go into detail, on these various regions, in the subsequent sections.
 
 
 ## Main Controls
+The first thing to note, is that as with the _File_ menu options, until a theme has been opened, most  of the buttons are disabled. CTk Theme Builder maintains the state of your session, and enables / disables buttons and options accordingly. For example, if you save your theme, the _Save_ button becomes disabled until you modify your theme again.
+
 #### Select Theme
 This is a drop-down menu which allows you to select a theme, on which to begin work. The list is generated based upon entries in your user theme location (please see the Preferences section).
 
