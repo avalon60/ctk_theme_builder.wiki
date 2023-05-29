@@ -21,7 +21,7 @@ To obtain a list of options, run the command:
   
 Note that with some Python installations, you may need to run the above command with *python3*, instead of *python*.
 
-## ZIP Package
+## ZIP Packages
 
 To obtain a ZIP package, look at the available releases of CTk Theme Builder, on the GitHub project page. The installable archives start with "ctk\_theme\_builder-", followed by the version, and ending with .zip. For example: <i>ctk\_theme\_builder-2.0.0.zip`</i>
 
