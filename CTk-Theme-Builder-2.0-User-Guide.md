@@ -1,5 +1,5 @@
 
-# CTk Theme Builder Introduction
+# CTk Theme Builder - Getting Started
 
 ### Primary Windows
 There are two main windows, the *Control Panel* and the *Preview Panel*. There are a sections in the guide, which cover these panels as well as other dialogues.
