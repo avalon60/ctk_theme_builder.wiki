@@ -1,4 +1,3 @@
-[<- Back to Contents](user_guide.md)
 # CTk Theme Builder Deployment
 
 ## Requirements
@@ -79,5 +78,3 @@ Most operating systems, with a Graphical User Interface, tend to provide a launc
 For example, you can create a desktop shortcut on Windows, in order to launch the *ctk\_theme\_builder* script, described earlier. Linux ports tend to have similar facilities. 
 
 You'll need to Google how to set up a shortcut / launcher for your specific operating system. 
-
-[<- Back to Contents](user_guide.md)
