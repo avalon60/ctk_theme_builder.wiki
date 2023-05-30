@@ -28,7 +28,7 @@ To obtain a ZIP package, look at the available releases of CTk Theme Builder, on
 Install using the following steps:  
   
 1. From the zip file, extract the theme\_builder\_setup.py file.
-2. Run the install command using both the -a and -h flags.
+2. Run the install command using both the -i and -a flags.
 
 Example:
 
