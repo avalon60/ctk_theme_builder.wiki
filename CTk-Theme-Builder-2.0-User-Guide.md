@@ -223,7 +223,7 @@ We can see from the display, that we are working on the *Dark* appearance mode (
 This operation does not include the Theme Palette properties.
 
 #### Sync Palette
- This behaves in a similar fashion to the *Sync Modes* button, except that is only effects changes to the *Theme Palette* colours.
+The Theme Palette holds a separate set of colours, for each of your theme's appearance modes. This function behaves in a similar fashion to the *Sync Modes* button, except that it only effects changes to the *Theme Palette* colours.
  
 #### Remaining Buttons
 Hopefully you will find the functionality of *Save*, *Save As*, *Delete* and *Quit* somewhat obvious.
