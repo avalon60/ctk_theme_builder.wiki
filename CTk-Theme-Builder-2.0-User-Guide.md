@@ -166,7 +166,7 @@ Note that a "TestCard" theme is automatically included when you install CTk Them
 #### Preview Appearance
 This option allows you to switch the *Preview Panel* (covered in a later section)  between the CustomTkinter *Light* and *Dark* modes. 
 
-This also causes the *Theme Palette* and *Colour Mappings* regions to update, to reflect the colours configured for the selected mode.
+This also causes the *Theme Palette* and *Colour Mappings* regions to update, to reflect the widget colour properties configured for the selected mode.
 
 #### Top Frame
 The default position for the *Top Frame* is set to enabled. If enabled this renders the Preview Panel, in such as way as to emulate the rendered widgets inside an embedded (top) frame.
