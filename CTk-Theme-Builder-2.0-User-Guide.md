@@ -237,11 +237,11 @@ The *Widget Geometry* buttons allow you to target a particular widget type, and 
 ![geometry-dialog](https://github.com/avalon60/ctk_theme_builder/assets/89534395/2651f55e-8281-44b8-8c31-f7cf760eb228)
 
 
-To make adjustments,adjust the sliders and the rendered widget will respond, to provide a mini-preview or the effects of your changes.
+To make adjustments, move the sliders and the rendered widget will respond, to provide a mini-preview or the effects of your changes.
 
 Depending on the widget type, different property sliders may appear.
 
-When you *Save* your changes, the preview panel will also update any matching widget types.
+When you *Save* your changes, the preview panel will also update the rendering accordingly, for any matching widget types.
 
 ## Theme Palette
 Depending on your methodology, you might find the *Theme Palette*, more or less useful. It's an area where you can persist colours, whilst switching between *Filter View* selections, as well as between theme maintenance sessions. 
