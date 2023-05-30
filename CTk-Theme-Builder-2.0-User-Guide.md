@@ -173,7 +173,7 @@ The default position for the *Top Frame* is set to enabled. If enabled this rend
 
 When CustomTkinter renders a top frame, it uses the top\_fg\_color property to determine the frame's foreground colour. This is often a contrasting shade (or colour) to the parent frame's fg\_colour.
 
-It's a good idea to toggle this switch, to make sure that your widgets render well, in both modes.
+It's a good idea to toggle this switch, to ensure that your widgets render well, in both modes.
 
 #### Render Disabled
 You should occasionally enable this switch, to see how your widget colours render, when they have been disabled. 
