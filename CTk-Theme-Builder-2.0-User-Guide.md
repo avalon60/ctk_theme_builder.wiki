@@ -87,7 +87,7 @@ For a new installation the application defaults to using the GreyGhost theme. If
 ### Appearance Mode
 
 This option allows you to choose the Appearance Mode. Changing this effects a change to the Control Panel's  appearance mode. Currently, *Light* and *Dark* modes are supported.
-Changing this has an instant effect, once the _Save_ button is pressed. Be aware that the default theme will not appear to change when you switch appearance modes - this is intentional.
+Changing this has an instant effect, once the _Save_ button is pressed. Be aware that the default theme, GreyGhost, will not appear to change when you switch appearance modes - this is by design.
 
 ### Tooltips
 By default tooltips are enabled. The application is quite generous with tooltips and you might find these useful. However, if you wish you can disable these via this option.
