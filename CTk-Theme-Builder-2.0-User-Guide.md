@@ -229,6 +229,8 @@ This operation does not include the Theme Palette properties.
 Hopefully you will find the functionality of *Save*, *Save As*, *Delete* and *Quit* somewhat obvious.
 Needless to say, if you have any unsaved changes, you will be prompted with a choice of what you wish to do with them.
 
+NOTE: You should use the CTk Theme Builder app to delete unwanted theme files. Deleting them from outside of the application, can lead to orphaned template files, accumulating on disk.
+
 ## Widget Geometry
 The *Widget Geometry* buttons allow you to target a particular widget type, and adjust its geometry properties (corner radius, border width etc).
 
