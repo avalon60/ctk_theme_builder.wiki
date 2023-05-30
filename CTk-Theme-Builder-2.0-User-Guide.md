@@ -280,7 +280,7 @@ By using the right mouse click, you can also Copy / Paste colours between tiles.
 
 # Colour Harmonics
 
-The *Colour Harmonics* panel, becomes available when you open a theme.
+The *Colour Harmonics* panel, is accessed via the *Tools* menu, and only becomes available when you open a theme.
 
 The idea behind it, is that you can generate colours, around which you can base a new theme.
 
@@ -290,7 +290,7 @@ The idea behind it, is that you can generate colours, around which you can base 
 
 Amongst other functions, right clicking the *Keystone Colour* tile, presents a *Paste* option, allowing you to seed a hex colour code, which is then used to generate complementary colours. The core generated colours are rendered below the Keystone Colour* on the left. 
 
-The tiles to the right are produced by taking the core colours, and copying them to the first row. Theses are then used to produce shade variants, with each successive row being darkened slightly, as you scan down the rows. 
+The tiles to the right are produced by taking the core colours, and copying them to the first row. Theses are then used to produce shade variants, with each successive row being darkened slightly, as you scan down from the top row of colours, to the bottom. 
 
 You can of course, copy one of the generated darker shades and paste it to the *Keystone Colour*, causing it to generate another set of shade variants. 
 
