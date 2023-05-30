@@ -36,7 +36,7 @@ Example:
 
 In the example, the utilities folder, is just an arbitrary parent folder location.
 
-If one doesn't already exist, this will cause a ctk\_theme\_builder directory to be created, below the utilities folder. The ZIP file will be unpacked to the folder and the application will be set up into a runnable state. 
+If one doesn't already exist, this will cause a ctk\_theme\_builder directory to be created, below the utilities folder. The ZIP file will be unpacked to the folder and the application will be set up into an executable state. 
 
   If there is already an installation of ctk\_theme\_builder, below the specified installation location, theme\_builder\_setup.py will attempt an upgrade.   
   
@@ -70,7 +70,7 @@ OR
 `.\ctk_theme_builder` (Windows)
 
 ## PATH Variable
-If you don't want to include the pathname to the CTk Theme Builder script, you can always change your operating system PATH variable, to include the installation directory.
+If you don't want to include the path-name to the CTk Theme Builder script, you can always change your operating system PATH variable, to include the installation directory.
 
 ## Desktop Launchers
 Most operating systems, with a Graphical User Interface, tend to provide a launcher mechanism which can be set up on the desktop. 
