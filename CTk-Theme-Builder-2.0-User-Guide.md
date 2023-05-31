@@ -208,7 +208,7 @@ This allows you to roll back any changes to your last *Save*. When this is done,
 We all make mistakes ;o)
 
 #### New Theme
-As this suggests, this allows you to create a brand new theme. When pressed a pop-up dialogue will be displayed, where you can enter the new theme name.
+As this suggests, this allows you to create a brand new theme. When pressed a pop-up dialogue will be displayed, where you can enter the new theme name. When you click *OK* on the New Theme pop-up dialog, the theme is created and automatically saved. 
 
 If you have been working on another theme, and have unsaved changes, a pop-up dialogue will appear, asking you if you wish to discard your changes.
 
