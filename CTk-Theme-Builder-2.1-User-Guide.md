@@ -55,6 +55,7 @@ When you first start CTk Theme Builder, if you don't have a theme selected, you 
 
 The options on the *File* menu, have corresponding buttons in the left hand region of the control panel. Please refer to the section on the Control Panel to read about their function.
 
+#### Provenance
 The file menu also includes a Provenance option, which provides details of who created the theme, as well as other details as we see here:
 
 ![Provenance](https://github.com/avalon60/ctk_theme_builder/assets/89534395/2c844dcb-7479-4725-ba70-405cae9d0e4c)
