@@ -54,7 +54,9 @@ The options of the File menu, bear a close correspondence to the buttons display
 When you first start CTk Theme Builder, if you don't have a theme selected, you will find that most of the *File* menu options are disabled. They only become enabled when you start working on a theme.
 
 #### Options
-The options on the *File* menu, have corresponding buttons in the left hand region of the control panel. Please refer to the section on the Control Panel to read about their function.
+The options on the *File* menu, have corresponding buttons in the left hand region of the control panel. Please refer to the section on the Control Panel to read about their respective function. 
+
+Options which are not included as *Control Panel* buttons, are described here.
 
 #### Provenance
 The _File_ menu also includes a _Provenance_ option, which provides details of who created the theme, as well as other details, as we see here:
