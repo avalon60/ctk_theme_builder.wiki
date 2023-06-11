@@ -209,9 +209,15 @@ The *Tag Keystone* button, causes the Keystone colour and the chosen harmony met
 ### Merge Themes
 The *Merge Themes* function allows you to create a new theme based upon two existing themes. It allows to to choose an appearance mode from each of the two selected themes, and combine them into a new theme. The dialog looks like this:  
 
-![merge-themes](https://github.com/avalon60/ctk_theme_builder/assets/89534395/4d8b62f4-85ff-44dd-9cf4-e53ca67b8de4)
+![merge-themes](https://github.com/avalon60/ctk_theme_builder/assets/89534395/b83e52af-64fe-4376-957f-b13271e3b6f5)
+
+As you can see, you can select the appearance mode required from each of your selected themes. The _Map primary mode to_ radio button, allows you to define which appearance mode of the new theme, the select mode of the primary theme selection, should be mapped to. The secondary theme  adopts the complementary mode to this selection. 
+
+The new theme adopts all non-color properties from the primary theme selection.
 
 ### The About CTk Theme Builder Dialog
+
+About the About dialog...
 
 ![about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/e37d58b7-6e6b-4291-acb5-77d64f22c5d5)
 
