@@ -80,6 +80,8 @@ When you select this menu option, the QA app is launched, and renders based upon
 
 As you can see the UI Scaling has been set to 80%. The QA application has been enhanced to remember the last scaling setting selection as well as the placement of the window on your desktop.
 
+**The QA application, once launched is autonomous; you will need to close it yourself, once it has served its purpose.**
+
 
 ## Tools Menu
 
