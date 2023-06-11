@@ -81,7 +81,7 @@ When you select this menu option, the QA app is launched, and renders based upon
 As you can see the UI Scaling has been set to 80%. The QA application has been enhanced to remember the last scaling setting selection as well as the placement of the window on your desktop.
 
 
-### Tools Menu
+## Tools Menu
 
 ![tools-menu](https://github.com/avalon60/ctk_theme_builder/assets/89534395/da6da554-56fd-4bb8-9131-6c4a89deac4c)
 
@@ -97,7 +97,7 @@ The Colour Harmonics option is only enabled, when you start working on a theme.
 Each of these options, are covered in their own dedicated section of the guide. 
 
 
-# Preferences
+### Preferences
 The Preferences dialogue is accessed via the *Tools->Preferences* menu option.
 The preferences screen will appear something like this:
 
@@ -107,47 +107,47 @@ When you start CTk Theme Builder for the very first time, the theme will be set 
 
 For new installations, the Preferences dialogue should be the first Port of call.
 
-### Author
+#### Author
 For a new installation the Author defaults to the user id that you are logged in as. You can simply over-type this, to whatever suits. The author is embedded into the JSON, of any theme files that you create.
 
 
-### Control Panel Theme
+#### Control Panel Theme
 
 For a new installation the application defaults to using the GreyGhost theme. If you are not comfortable with this theme, there are a number to choose from. Please be aware that after saving you preferences, the new theme will not come into effect until you re-launch CTk Theme Builder.
 
-### Appearance Mode
+#### Appearance Mode
 
 This option allows you to choose the Appearance Mode. Changing this effects a change to the Control Panel's  appearance mode. Currently, *Light* and *Dark* modes are supported.
 Changing this has an instant effect, once the _Save_ button is pressed. Be aware that the default theme, GreyGhost, will not appear to change when you switch appearance modes - this is by design.
 
-### Tooltips
+#### Tooltips
 By default tooltips are enabled. The application is quite generous with tooltips and you might find these useful. However, if you wish you can disable these via this option.
 
-### Colour Palette Labels
+#### Colour Palette Labels
 If you wish to save some real-estate, you can disable colour palette labels.
 By default they are enabled, and you should see something similar to what is shown here:  
   
 ![palette-labels](https://github.com/avalon60/ctk_theme_builder/assets/89534395/f5545f81-c2a0-4b1f-befe-f6b816d37a77)
 
-### Load Last Theme
+#### Load Last Theme
 If enabled, this causes the last theme you were working on to be automatically opened, when you next start CTk Theme Builder.
 
-### Copy / Paste
+#### Copy / Paste
 Most colour tiles in the application provide *Copy & Paste* functions (some only provide *Copy*), via a right-click to the tile. This way you can copy a colour from one tile and paste it to another.
 
 Linux users should be aware that by default the clipboard contents are emptied if the application is closed. However, there are tools such as *Clipboard Manager*, which can prevent this.
 
-### Single Click Paste
+#### Single Click Paste
 This option is disabled by default. When set to enabled, it activates the single left mouse click to be used to paste colours into a property colour, or palette tile. Be aware that if you enable this, it's all too easy to get mouse-click happy and perform an unintentional paste. If you want to play it safe, stick to using the right click -> context menu to perform a paste operation.
 
-### Adjust Shade Step
+#### Adjust Shade Step
 This setting allows you to tune the shade step options, which are available when you right click a colour tile. The larger the value chosen, the bigger the colour shade step applied, when the *Lighten Shade/Darken Shade*options are selected.
 
 ![shade-steps](https://github.com/avalon60/ctk_theme_builder/assets/89534395/7cc8cfb9-e5c9-4c5b-9b8c-d71541a70224)
 
 *Shade Steps* influence the behaviour demonstrated in the above image, which is taken from the *Colour Mappings* region of the *Control Panel*. This is covered later, in the *Control Panel* section. 
 
-### Colour Picker
+#### Colour Picker
 Right clicking a colour tile, on any update-able tile, will cause a floating menu to appear. Included on the menu is a *Colour Picker* option. When selected a pop-up will appear, allowing you to choose, or paste a colour.
 
 ![colour-picker](https://github.com/avalon60/ctk_theme_builder/assets/89534395/e5ecbb83-c875-47b7-9320-aedad20d30ef)
@@ -157,17 +157,68 @@ When the colour picker appears, the initial colour will automatically reflect th
 
 The appearance of the Colour Picker will vary, depending on your operating system. On Linux you will see the Tkinter, built-in colour picker, whereas for example on Windows, you will see a Windows native colour picker. 
  
-### Harmony Shade Step
+#### Harmony Shade Step
 This setting allows you to tune the behaviour of the colours generated in the Colour Harmonics dialogue. The larger the selected value, the bigger the difference in consecutive shades generated to the right side of the dialogue.
 
 ![colour-harmonics](https://github.com/avalon60/ctk_theme_builder/assets/89534395/417e0afe-6d92-4483-96bb-7b8733cc4581)
 The *Harmonics Panel* is cover a little later.
 
-### Themes Location
+#### Themes Location
 The default folder for storing your themes, is the ctk\_theme\_builder/user_themes folder. However you can elect to change this by clicking the Themes Folder icon. This will allow you to navigate to, and select an alternative location.
 
 NOTE: If you change the theme location at any time, you will need to manually copy / paste your themes from the old location, to the new location, as required.  
 
+
+### Colour Harmonics
+
+The *Colour Harmonics* panel, is accessed via the *Tools* menu, and only becomes available when you open a theme.
+
+The idea behind it, is that you can generate colours, around which you can base a new theme.
+
+
+![harmonics](https://github.com/avalon60/ctk_theme_builder/assets/89534395/26160748-c1c9-4d6c-9829-715522932459)
+
+
+Amongst other functions, right clicking the *Keystone Colour* tile, presents a *Paste* option, allowing you to seed a hex colour code, which is then used to generate complementary colours. The core generated colours are rendered below the Keystone Colour* on the left. 
+
+The tiles to the right are produced by taking the core colours, and copying them to the first row. Theses are then used to produce shade variants, with each successive row being darkened slightly, as you scan down from the top row of colours, to the bottom. 
+
+You can of course, copy one of the generated darker shades and paste it to the *Keystone Colour*, causing it to generate another set of shade variants. 
+
+#### Method Options
+
+The drop-down menu, below the *Keystone Colour* tile, allows you the choice of a number of harmony methods:
+
+* Analogous (2)
+* Complementary (1)
+* Split-complementary (2)
+* Triadic (2)
+* Tetradic (3)
+
+The numbers in parentheses, indicate the number of generated complementary colours, associated with the method chosen.
+
+You can read more about the methods [here](https://www.oberlo.com/blog/color-combinations-cheat-sheet)
+
+#### Copy to Palette
+
+When pressed, the *Copy to Palette* button, causes the *Keystone Colour*, and the generated colours, immediately below it, to be copied to the *Scratch* tiles on the theme's Theme Palette display. 
+
+#### Tag Keystone
+The *Tag Keystone* button, causes the Keystone colour and the chosen harmony method to be tagged to your theme. If you subsequently open the *Colour Harmonics* panel, for a given theme, the colours will be restored to the same state, as per when they were tagged.  
+
+### Merge Themes
+The *Merge Themes* function allows you to create a new theme based upon two existing themes. It allows to to choose an appearance mode from each of the two selected themes, and combine them into a new theme. The dialog looks like this:  
+  
+
+### The About CTk Theme Builder Dialog
+
+![about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/e37d58b7-6e6b-4291-acb5-77d64f22c5d5)
+
+This is accessible, via the Tools menu.  
+
+Aside from a picture of a cute tekno-colour bear, the About dialogue is useful for confirming the versions of CTk Theme Builder & CustomTkinter you are working with. 
+
+If you are creating an issue on GitHub, you should quote the reported versions on the About dialogue.
 
 # Control Panel
 
@@ -309,43 +360,6 @@ By using the right mouse click, you can also Copy / Paste colours between tiles.
 
 
 
-# Colour Harmonics
-
-The *Colour Harmonics* panel, is accessed via the *Tools* menu, and only becomes available when you open a theme.
-
-The idea behind it, is that you can generate colours, around which you can base a new theme.
-
-
-![harmonics](https://github.com/avalon60/ctk_theme_builder/assets/89534395/26160748-c1c9-4d6c-9829-715522932459)
-
-
-Amongst other functions, right clicking the *Keystone Colour* tile, presents a *Paste* option, allowing you to seed a hex colour code, which is then used to generate complementary colours. The core generated colours are rendered below the Keystone Colour* on the left. 
-
-The tiles to the right are produced by taking the core colours, and copying them to the first row. Theses are then used to produce shade variants, with each successive row being darkened slightly, as you scan down from the top row of colours, to the bottom. 
-
-You can of course, copy one of the generated darker shades and paste it to the *Keystone Colour*, causing it to generate another set of shade variants. 
-
-### Method Options
-
-The drop-down menu, below the *Keystone Colour* tile, allows you the choice of a number of harmony methods:
-
-* Analogous (2)
-* Complementary (1)
-* Split-complementary (2)
-* Triadic (2)
-* Tetradic (3)
-
-The numbers in parentheses, indicate the number of generated complementary colours, associated with the method chosen.
-
-You can read more about the methods [here](https://www.oberlo.com/blog/color-combinations-cheat-sheet)
-
-### Copy to Palette
-
-When pressed, the *Copy to Palette* button, causes the *Keystone Colour*, and the generated colours, immediately below it, to be copied to the *Scratch* tiles on the theme's Theme Palette display. 
-
-### Tag Keystone
-The *Tag Keystone* button, causes the Keystone colour and the chosen harmony method to be tagged to your theme. If you subsequently open the *Colour Harmonics* panel, for a given theme, the colours will be restored to the same state, as per when they were tagged.  
-
 
 # Preview Panel
 The *Preview Panel* is launched as soon as a theme is opened. This panel listens for instructions, sent by the *Control Panel*, which tell it what widget   properties, to adjust within the display. It's job, is to make the task of maintaining themes as WYSIWYG as possible.
@@ -358,17 +372,7 @@ Whenever you change a widget property, whether that be a colour property or a pr
 The only way to close the *Preview Panel* is via the *Quit* button, on the *Control Panel* interface. Doing so causes a message to be sent, telling it to close down.
 
 Please refer to *Known Issues & Behaviours* for details on some behaviours of the *Preview Panel*.
- 
 
-# The About CTk Theme Builder Dialog
-
-![about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/e37d58b7-6e6b-4291-acb5-77d64f22c5d5)
-
-This is accessible, via the Tools menu.  
-
-Aside from a picture of a cute tekno-colour bear, the About dialogue is useful for confirming the versions of CTk Theme Builder & CustomTkinter you are working with. 
-
-If you are creating an issue on GitHub, you should quote the reported versions on the About dialogue.
 
 # Composite Widgets
 This section covers widgets which are composites of other widgets. These are worth mentioning to avoid any confusion.
