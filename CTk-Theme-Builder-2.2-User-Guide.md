@@ -211,7 +211,9 @@ The *Merge Themes* function allows you to create a new theme based upon two exis
 
 ![merge-themes](https://github.com/avalon60/ctk_theme_builder/assets/89534395/b83e52af-64fe-4376-957f-b13271e3b6f5)
 
-As you can see, you can select the appearance mode required from each of your selected themes. The "_Map primary mode to_" selection, allows you to define which appearance mode of the new theme, the select mode of the primary theme selection, should be mapped to. The secondary theme  adopts the complementary mode to this selection. 
+As you can see, you can select the appearance mode required from each of your selected themes.
+ 
+ The "_Map primary mode to_", allows you to choose which appearance mode of the new theme, the selected primary theme's mode, should be mapped to. The secondary theme adopts the complementary mode to this selection. For example, if you map the primary theme's selections to the "Light" mode of the new theme, the secondary theme selections will be mapped to the "Dark" mode.
 
 The new theme adopts all non-color properties from the primary theme selection.
 
