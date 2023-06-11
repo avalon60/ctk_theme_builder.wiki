@@ -6,15 +6,6 @@
 ### A Bit of History
 In case you are wondering, "so where is CTk Theme Builder version 1.0?", well it was never made public. CTk Theme Builder, started with very humble beginnings. In fact it started with a crude CustomTkinter program which was used to display the results of theme file modifications, performed using a Vim editor (yes I use Vim - sue me ;o). Features were added and added, and well, the project grew legs and became a bit of an obsession. Version 1.0 was based on CustomTkinter 4, which had a radically different JSON format for the theme files. So when Tom decided to release v5 with a drastically different format, I decided to take a break and let things with the new version, bed in. Anyway, although the initial CTk Theme Builder was functional, it was never as polished as I would have liked.  The v5 format was actually a game changer - much improved and more object oriented, although it did present some non-trivial re-engineering challenges, but finally, here we are.
 
-### What's New in CTk Theme Builder 2.2
-There are several new features in 2.2:
-
-* The ability to flip Light and Dark modes around for the currently selected theme, accessible via the _File_ menu;
-* A new quality assurance app, which can be launched from the _File_ menu.
-* A new _Merge Themes_ function, accessible via the _Tools_ menu.
-
-NOTE: version 2.1 was a more modest release which introduced a new _Provenance_ option on the  _File_ menu. This allows you to view the details of when a theme was created, along with the authors name etc.
-
 ### CustomTkinter Version
 Version 2.2 of CTk Theme Builder was designed around CustomeTkinter 5.1.3. Any behaviours / features described herein, are based upon this version. When you install CTk Theme Builder, it will install library modules into a virtual environment. Included in this will be CustomTkinter 5.1.3. If you upgrade the installed CustomTkinter version, this may have unpredictable results.
 
@@ -403,6 +394,15 @@ As you can guess by the name, this is an extension of the CTkFrame widget. With 
 
 The CTkTabview widget is a composite of CTkFrame and CTkSegmentedButton. It has no properties of its own in a theme file and so inherits its defaults from these two widget types.
 
+
+# What's New in CTk Theme Builder 2.2
+There are several new features in 2.2:
+
+* The ability to flip Light and Dark modes around for the currently selected theme, accessible via the _File_ menu;
+* A new quality assurance app, which can be launched from the _File_ menu.
+* A new _Merge Themes_ function, accessible via the _Tools_ menu.
+
+NOTE: version 2.1 was a more modest release which introduced a new _Provenance_ option on the  _File_ menu. This allows you to view the details of when a theme was created, along with the authors name etc.
 
 # Known Issues and Behaviours
 
