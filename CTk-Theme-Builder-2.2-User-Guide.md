@@ -407,7 +407,7 @@ There are some issues which needed to be worked around, in respect of the *Previ
 3. CTk 5.1.2: CTkSegmentedButton property setting issues [#1562](https://github.com/TomSchimansky/CustomTkinter/issues/1562)
 4. CTk 5.1.2: CTkOptionMenu.configure(text\_color\_disabled=...) raises exception [#1559](https://github.com/TomSchimansky/CustomTkinter/issues/1559)
 5.  CTk 5.1.2: Disabling CTkLabel - no text_color_disabled property (Regression) [#1557](https://github.com/TomSchimansky/CustomTkinter/issues/1557)
-6. CTk 5.1.3: CTkCheckBox has no supporting configure option for checkmark_color [#1703]
+6. CTk 5.1.3: CTkCheckBox has no supporting configure option for checkmark_color [#1703](https://github.com/TomSchimansky/CustomTkinter/issues/1703)
 
 CTk Theme Builder has a safety mechanism, allowing it to avoid most of these issues. It does this by taking a less surgical approach to updating the *Preview Panel*. Rather than updating at the widget level, a full top level refresh is performed, tearing down the frames and rebuilding the widgets within the top level. This is not as elegant as the default behaviour, but it does allow you to get on with the task at hand. If / when these issues are discovered to have been fixed, the Preview Panel will be updated accordingly.
 
