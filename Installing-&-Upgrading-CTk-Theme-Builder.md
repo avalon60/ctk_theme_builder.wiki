@@ -41,7 +41,7 @@ Example:
 
 `python theme_builder_setup.py -i /home/clive/utilities -a /tmp/ctk_theme_builder-2.0.0.zip`
 
-In the example, the utilities folder, is just an arbitrary parent folder location.
+In the example, the utilities folder, is just an arbitrary parent folder location, which must be created in advance.
 
 If one doesn't already exist, this will cause a ctk\_theme\_builder directory to be created, below the utilities folder. The ZIP file will be unpacked to the folder and the application will be set up into an executable state. 
 
