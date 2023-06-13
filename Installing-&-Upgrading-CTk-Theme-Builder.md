@@ -37,6 +37,10 @@ Install using the following steps:
 1. From the zip file, extract the theme\_builder\_setup.py file.
 2. Run the install command using both the -i and -a flags.
 
+You need a command window to run the install the application. On windows, you should be able to right click a folder in Windows Explorer, and select _CMD Prompt Here_. Another option is to click the Windows search (bottom left) and where it says _Type search here_, enter the commend _CMD_ and press _Enter_.
+
+For Linux, you can open a Terminal. This is often available as a menu option, but if not, you may need to Google the subject for your specific Linux distribution. 
+
 Example:
 
 `python theme_builder_setup.py -i /home/clive/utilities -a /tmp/ctk_theme_builder-2.0.0.zip`
