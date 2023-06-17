@@ -35,7 +35,7 @@ To obtain a ZIP package, look at the available releases of CTk Theme Builder, on
 Install using the following steps:  
   
 1. From the zip file, extract the theme\_builder\_setup.py file.
-2. Run the install command using both the -i and -a flags.
+2. Run the install command using both the -i and -p flags.
 
 You need a command window to run the setup utility. On windows, you should be able to right click a folder in Windows Explorer, and select _CMD Prompt Here_. Another option is to click the Windows search (bottom left) and where it says _Type search here_, enter the commend _CMD_ and press _Enter_. There is also a further option, simply enter the text _CMD_, into the navigation field at the top of Windows Explorer and press Enter.
 
@@ -43,7 +43,7 @@ For Linux, you can open a Terminal. This is often available as a menu option, bu
 
 Example:
 
-`python theme_builder_setup.py -i /home/clive/utilities -a /tmp/ctk_theme_builder-2.0.0.zip`
+`python theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.0.0.zip`
 
 In the example, the utilities folder, is just an arbitrary parent folder location, which must be created in advance.
 
