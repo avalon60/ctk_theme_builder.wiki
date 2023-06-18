@@ -72,7 +72,9 @@ This option becomes available when you open a theme.
 
 The Quality Assurance (QA) application, is an enhanced version of the complex_example.py, which Tom Schimansky included as an example application, with CustomTkinter 5.1.
 
-It is strongly recommended that you take advantage of this feature. It serves as a more realistic rendering of your theme. When you think your theme is complete, or almost complete, launching this app provides the nearest thing to an acid test.
+It is strongly recommended that you take advantage of this feature. It serves as an alternate rendering of your theme. When you think your theme is complete, or almost complete, launching this app provides the nearest thing to an acid test. 
+
+A key distinction here, is that the QA app does not employ any frames embedded within another frame, which is in contrast to the CTk Theme Builder preview panel. Becuase of this, you don't get to see the CTkFrame top_fg_color effects. So by using both the QA app and the preview panel, you get to see a more varied implementation of the theme.
 
 When you select this menu option, the QA app is launched, and renders based upon the current state of your work in progress theme. Make a change and re-launch the QA app and you can see the effect. You don't need to perform a Save operation of your theme, to review the effect of your changes. Here is an example screen shot:
 
