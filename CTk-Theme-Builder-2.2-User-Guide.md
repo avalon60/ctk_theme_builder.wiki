@@ -2,7 +2,7 @@
 # Introduction
 
 ### Acknowledegments
-*A thank-you to my ever patient, ever loving, beautiful wife, who has let me hide in my office and beaver away at this project, for many an hour.*
+*A thank-you to my ever patient, ever loving, beautiful wife, who has let me hide in my office and beaver away at this project, for many an hour.*  
 *I would also like to thank my friend and colleague, Jan Bejec, for his graphics contributions.*
 
 ### A Bit of History
