@@ -77,7 +77,7 @@ The Quality Assurance (QA) application, is an enhanced version of the complex_ex
 
 It is strongly recommended that you take advantage of this feature. It serves as an alternate rendering of your theme. When you think your theme is complete, or almost complete, launching this app provides the nearest thing to an acid test. 
 
-A key distinction here, is that the QA app does not employ any frames embedded within another frame, which is in contrast to the CTk Theme Builder preview panel. Becuase of this, you don't get to see the CTkFrame top_fg_color effects. So by using both the QA app and the preview panel, you get to see a more varied implementation of the theme.
+A key distinction here, is that the QA app does not employ any frames embedded within another frame, which is in contrast to the CTk Theme Builder preview panel. Because of this, you don't get to see the CTkFrame top_fg_color effects. So by using both the QA app and the preview panel, you get to see a more varied implementation of the theme.
 
 When you select this menu option, the QA app is launched, and renders based upon the current state of your work in progress theme. Make a change and re-launch the QA app and you can see the effect. You don't need to perform a Save operation of your theme, to review the effect of your changes. Here is an example screen shot:
 
@@ -168,7 +168,7 @@ The appearance of the Colour Picker will vary, depending on your operating syste
 This setting allows you to tune the behaviour of the colours generated in the Colour Harmonics dialogue. The larger the selected value, the bigger the difference in consecutive shades generated to the right side of the dialogue.
 
 ![colour-harmonics](https://github.com/avalon60/ctk_theme_builder/assets/89534395/417e0afe-6d92-4483-96bb-7b8733cc4581)
-The *Harmonics Panel* is cover a little later.
+The *Harmonics Panel* is covered a little later.
 
 #### Themes Location
 The default folder for storing your themes, is the ctk\_theme\_builder/user_themes folder. However you can elect to change this by clicking the Themes Folder icon. This will allow you to navigate to, and select an alternative location.
