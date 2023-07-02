@@ -420,19 +420,22 @@ As you can guess by the name, this is an extension of the CTkFrame widget. With 
 
 The CTkTabview widget is a composite of CTkFrame and CTkSegmentedButton. It has no properties of its own in a theme file and so inherits its defaults from these two widget types.
 
-
 # What's New in CTk Theme Builder 2.3
 There are several new features in 2.3:
 
 * The ability to control widget scaling for all display components;
-* The QA (Quality Assurance) application is automatically closed, when you exit theme builer;
+* The QA (Quality Assurance) application instances are automatically closed, when you exit theme builder;
 * Fixed issues in CustomTkinter, now make for a better experience. CTk Theme builder, no longer has to do full preview panel refreshes to compensate for related property changes.
-
-NOTE: version 2.1 was a more modest release which introduced a new _Provenance_ option on the  _File_ menu. This allows you to view the details of when a theme was created, along with the authors name etc.
+* Improved rendering flow, when the application launches, where the Load Last Theme preference is enabled.
+* A new theme, NeonBanana has been added. (A hat tip to @rigvedmaanas, whose Flipper Zero theme inspired the Dark Mode)
 
 # Known Issues and Behaviours
 
 ### CustomtKinter
+
+#### CTkLabel Disabled Text
+There is currently no method or theme property, to set disabled text colour for CTkLabel. When disabled, it currently defaults to what is presumably the underlying Tkinter default.
+ 
 #### DropdownMenu
 
 In addition, there is the *DropdownMenu* theme property to consider. You can perhaps think of this as a sub-component, used by *CTkComboBox* and *CTkOptionMenu*. The bottom line is that it is not a widget in its own right. This means that to effect any changes made to it in the *Control Panel*, we currently perform a similar action, to that described above - tearing down and rebuilding the widgets in the *Preview Panel*. Unfortunately these widget types don't currently have configurable properties, allowing the drop-down properties to be changed on the fly.
