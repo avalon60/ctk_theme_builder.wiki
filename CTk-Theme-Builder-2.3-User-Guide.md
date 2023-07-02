@@ -108,7 +108,7 @@ Each of these options, are covered in their own dedicated section of the guide.
 The Preferences dialogue is accessed via the *Tools->Preferences* menu option.
 The preferences screen will appear something like this:
 
-![preferences](https://github.com/avalon60/ctk_theme_builder/assets/89534395/fbe5926c-919c-4d1e-98be-7af54e91a1a8)
+![image](https://github.com/avalon60/ctk_theme_builder/assets/89534395/a87cc60c-9b7e-4429-824d-f8eedefeb53e)
 
 When you start CTk Theme Builder for the very first time, the theme will be set to _GreyGhost_, as we see in the above image.
 
@@ -169,6 +169,21 @@ This setting allows you to tune the behaviour of the colours generated in the Co
 
 ![colour-harmonics](https://github.com/avalon60/ctk_theme_builder/assets/89534395/417e0afe-6d92-4483-96bb-7b8733cc4581)
 The *Harmonics Panel* is covered a little later.
+
+#### Control Panel Scaling
+Here you can adjust the Widget Scaling of the _Control Panel_. This has an immediate effect, once you hit _Save_. 
+
+Note that may wish to resize the _Control Panel_ window, when the change is made. Once resized, CTk Theme Builder will remember the sizing, and display position, when you next start the app. 
+
+#### Preview Panel Scaling
+Here you can adjust the Widget Scaling of the Preview Panel. This has an immediate effect, once you hit _Save_. 
+
+Note that you may wish to resize the _Preview Panel_ window, when the change is made. Once resized, CTk Theme Builder will remember the sizing, and display position, when you next start the app. 
+
+#### QA App Scaling
+Here you can adjust the Widget Scaling of the QA (Quality Assurance) application. Unlike the previous two options, this does not have an immediate effect. This scaling is only actioned when you launch the application.
+
+Note that you may wish to resize the _QA App_ window, when the change is made. Once resized, CTk Theme Builder will remember the sizing, and display position, when you next start the app. 
 
 #### Themes Location
 The default folder for storing your themes, is the ctk\_theme\_builder/user_themes folder. However you can elect to change this by clicking the Themes Folder icon. This will allow you to navigate to, and select an alternative location.
