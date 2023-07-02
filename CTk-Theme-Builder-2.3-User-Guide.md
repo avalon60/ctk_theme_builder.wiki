@@ -15,7 +15,7 @@ Version 2.2 of CTk Theme Builder was designed around CustomeTkinter 5.1.3. Any b
 ### Primary Windows
 There are two main windows, the *Control Panel* and the *Preview Panel*. There are a sections in the guide, which cover these panels as well as other dialogues.
 
-![CTkThemeBuilder-about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/50cdd79a-1216-431c-a107-f40c2fe044f6)
+![image](https://github.com/avalon60/ctk_theme_builder/assets/89534395/da64aa22-310f-40b3-b6ef-cd95ce0bfe3a)
 
 
 The job of the *Control Panel* is to present necessary interface controls, giving you the means to create and manage the appearance of your theme. 
