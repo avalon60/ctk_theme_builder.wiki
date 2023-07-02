@@ -181,7 +181,7 @@ Here you can adjust the Widget Scaling of the Preview Panel. This has an immedia
 Note that you may wish to resize the _Preview Panel_ window, when the change is made. Once resized, CTk Theme Builder will remember the sizing, and display position, when you next start the app. 
 
 #### QA App Scaling
-Here you can adjust the Widget Scaling of the QA (Quality Assurance) application. Unlike the previous two options, this does not have an immediate effect. This scaling is only actioned when you launch the application.
+Here you can adjust the Widget Scaling of the QA (Quality Assurance) application. Unlike the previous two options, this does not have an immediate effect. This scaling is only actioned when you launch the quality assurance application.
 
 Note that you may wish to resize the _QA App_ window, when the change is made. Once resized, CTk Theme Builder will remember the sizing, and display position, when you next start the app. 
 
