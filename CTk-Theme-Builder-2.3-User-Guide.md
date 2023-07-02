@@ -380,7 +380,7 @@ By using the right mouse click, you can also Copy / Paste colours between tiles.
 # Preview Panel
 The *Preview Panel* is launched as soon as a theme is opened. This panel listens for instructions, sent by the *Control Panel*, which tell it what widget   properties, to adjust within the display. It's job, is to make the task of maintaining themes as WYSIWYG as possible.
 
-![preview-panel](https://github.com/avalon60/ctk_theme_builder/assets/89534395/f785217f-4a12-4a27-a4fd-634a8264c9ee)
+![image](https://github.com/avalon60/ctk_theme_builder/assets/89534395/cd0003b7-6b94-4efa-bef3-c778084b8d26)
 
 
 Whenever you change a widget property, whether that be a colour property or a property relating to the widget's geometry, a message is sent to the *Preview Panel*, instructing it as to what needs updating.
