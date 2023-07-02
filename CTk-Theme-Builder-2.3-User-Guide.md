@@ -10,7 +10,7 @@
 In case you are wondering, "so where is CTk Theme Builder version 1.0?", well it was never made public. CTk Theme Builder, started with very humble beginnings. In fact it started with a crude CustomTkinter program which was used to display the results of theme file modifications, performed using a Vim editor (yes I use Vim - sue me ;o). Features were added and added, and well, the project grew legs and became a bit of an obsession. Version 1.0 was based on CustomTkinter 4, which had a radically different JSON format for the theme files. So when Tom decided to release v5 with a drastically different format, I decided to take a break and let things with the new version, bed in. Anyway, although the initial CTk Theme Builder was functional, it was never as polished as I would have liked.  The v5 format was actually a game changer - much improved and more object oriented, although it did present some non-trivial re-engineering challenges, but finally, here we are.
 
 ### CustomTkinter Version
-Version 2.2 of CTk Theme Builder was designed around CustomeTkinter 5.1.3. Any behaviours / features described herein, are based upon this version. When you install CTk Theme Builder, it will install library modules into a virtual environment. Included in this will be CustomTkinter 5.1.3. If you upgrade the installed CustomTkinter version, this may have unpredictable results.
+Version 2.3 of CTk Theme Builder was designed around CustomeTkinter 5.2.0. Any behaviours / features described herein, are based upon this version. When you install CTk Theme Builder, it will install library modules into a virtual environment. Included in this will be CustomTkinter 5.2.0. If you upgrade, or downgrade the installed CustomTkinter version, this may have unpredictable results.
 
 ### Primary Windows
 There are two main windows, the *Control Panel* and the *Preview Panel*. There are a sections in the guide, which cover these panels as well as other dialogues.
@@ -146,6 +146,8 @@ Linux users should be aware that by default the clipboard contents are emptied i
 
 #### Single Click Paste
 This option is disabled by default. When set to enabled, it activates the single left mouse click to be used to paste colours into a property colour, or palette tile. Be aware that if you enable this, it's all too easy to get mouse-click happy and perform an unintentional paste. If you want to play it safe, stick to using the right click -> context menu to perform a paste operation.
+
+Changes to this preference, only take effect, when you restart the theme builder application.
 
 #### Adjust Shade Step
 This setting allows you to tune the shade step options, which are available when you right click a colour tile. The larger the value chosen, the bigger the colour shade step applied, when the *Lighten Shade/Darken Shade*options are selected.
@@ -419,42 +421,21 @@ As you can guess by the name, this is an extension of the CTkFrame widget. With 
 The CTkTabview widget is a composite of CTkFrame and CTkSegmentedButton. It has no properties of its own in a theme file and so inherits its defaults from these two widget types.
 
 
-# What's New in CTk Theme Builder 2.2
-There are several new features in 2.2:
+# What's New in CTk Theme Builder 2.3
+There are several new features in 2.3:
 
-* The ability to flip Light and Dark modes around for the currently selected theme, accessible via the _File_ menu;
-* A new quality assurance app, which can be launched from the _File_ menu.
-* A new _Merge Themes_ function, accessible via the _Tools_ menu.
+* The ability to control widget scaling for all display components;
+* The QA (Quality Assurance) application is automatically closed, when you exit theme builer;
+* Fixed issues in CustomTkinter, now make for a better experience. CTk Theme builder, no longer has to do full preview panel refreshes to compensate for related property changes.
 
 NOTE: version 2.1 was a more modest release which introduced a new _Provenance_ option on the  _File_ menu. This allows you to view the details of when a theme was created, along with the authors name etc.
 
 # Known Issues and Behaviours
 
 ### CustomtKinter
-
-#### Colour Property Updates
-There are some issues which needed to be worked around, in respect of the *Preview Panel* operations. During release 2.2.0 of CTk Theme Builder, the latest release of CustomTkinter was 5.1.3. This had several associated issues:  
-  
-1. CTk 5.1.2 CTkCheckBox.configure(text\_color\_disabled=...) causes exception [#1591](https://github.com/TomSchimansky/CustomTkinter/issues/1591)
-2. CTk 5.1.2: Omission: Theme JSON property checkmark\_color of CTkCheckBox has no configure option [#1586](https://github.com/TomSchimansky/CustomTkinter/issues/1586)
-3. CTk 5.1.2: CTkSegmentedButton property setting issues [#1562](https://github.com/TomSchimansky/CustomTkinter/issues/1562)
-4. CTk 5.1.2: CTkOptionMenu.configure(text\_color\_disabled=...) raises exception [#1559](https://github.com/TomSchimansky/CustomTkinter/issues/1559)
-5.  CTk 5.1.2: Disabling CTkLabel - no text_color_disabled property (Regression) [#1557](https://github.com/TomSchimansky/CustomTkinter/issues/1557)
-6. CTk 5.1.3: CTkCheckBox has no supporting configure option for checkmark_color [#1703](https://github.com/TomSchimansky/CustomTkinter/issues/1703)
-
-CTk Theme Builder has a safety mechanism, allowing it to avoid most of these issues. It does this by taking a less surgical approach to updating the *Preview Panel*. Rather than updating at the widget level, a full top level refresh is performed, tearing down the frames and rebuilding the widgets within the top level. This is not as elegant as the default behaviour, but it does allow you to get on with the task at hand. If / when these issues are discovered to have been fixed, the Preview Panel will be updated accordingly.
-
-In respect of number 5, the *Preview Panel* is unable to compensate, as it has no underlying property to work with. The disabled text colour of a CTkLabel, appears to be decided upon by Tkinter, as though we had rendered a tkinter.Label widget.
-
 #### DropdownMenu
 
 In addition, there is the *DropdownMenu* theme property to consider. You can perhaps think of this as a sub-component, used by *CTkComboBox* and *CTkOptionMenu*. The bottom line is that it is not a widget in its own right. This means that to effect any changes made to it in the *Control Panel*, we currently perform a similar action, to that described above - tearing down and rebuilding the widgets in the *Preview Panel*. Unfortunately these widget types don't currently have configurable properties, allowing the drop-down properties to be changed on the fly.
-
-#### Geometry Updates
-
-1.  CTk 5.1.2: CTkSegmentedButton width property seems to have no effect [	#1533](https://github.com/TomSchimansky/CustomTkinter/issues/1533) 
-
-This issue causes the described geometry property to be ignored.
 
 ### CTk Theme Builder
 #### Copy / Paste
