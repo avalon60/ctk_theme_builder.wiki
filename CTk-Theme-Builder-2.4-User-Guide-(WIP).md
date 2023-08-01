@@ -460,7 +460,7 @@ As with the *Theme Palette* tiles, floating menus are available, which allow you
 ![floating-menu](https://github.com/avalon60/ctk_theme_builder/assets/89534395/8696d5f7-292a-4272-8fed-f506f58878eb)
 
 #### Shade Adjustment Operations  
-The *Lighter Shade/Darker Shade* options, cause incremental adjustments in the shade of the colour, based upon the *Adjust Shade Step*, setting described under user *Preferences*. 
+The *Lighter Shade/Darker Shade* options, cause incremental adjustments in the shade of the colour, based upon the *Adjust Shade Step* setting, as described under user *Preferences*. 
 
 As you can see there are multiplier options, which allow you to magnify the shade step adjustment. 
 
