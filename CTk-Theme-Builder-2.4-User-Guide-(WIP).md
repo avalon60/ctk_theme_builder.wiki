@@ -125,7 +125,7 @@ As you can see the UI Scaling has been set to 80%. You can adjust the scaling wi
 The QA application, once launched is semi-autonomous; You can close it via the _Close_ button on the bottom right of the QA application. You can also open more than one instance of the QA application, allowing you to compare interim changes to the theme. From version 2.3 of the theme builder onward, all instances of the QA application are closed automatically, when you exit the theme builder via the Control Panel.
 
 
-## Tools Menu
+### Tools Menu
 
 ![tools-menu](https://github.com/avalon60/ctk_theme_builder/assets/89534395/da6da554-56fd-4bb8-9131-6c4a89deac4c)
 
