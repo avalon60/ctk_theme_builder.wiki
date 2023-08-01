@@ -33,7 +33,7 @@ Key features include:
 
 
 ### CustomTkinter Version
-Version 2.3 of CTk Theme Builder was designed around CustomeTkinter 5.2.0. Any behaviours / features described herein, are based upon this version. When you install CTk Theme Builder, it will install library modules into a virtual environment. Included in this will be CustomTkinter 5.2.0. If you upgrade, or downgrade the installed CustomTkinter version, this may have unpredictable results.
+Version 2.4 of CTk Theme Builder was designed around CustomeTkinter 5.2.0. Any behaviours / features described herein, are based upon this version. When you install CTk Theme Builder, it will install library modules into a virtual environment. Included in this will be CustomTkinter 5.2.0. If you upgrade, or downgrade the installed CustomTkinter version, this may have unpredictable results.
 
 
 ### Primary Panels
@@ -121,7 +121,7 @@ When you select this menu option, the QA app is launched, and renders based upon
 
 As you can see the UI Scaling has been set to 80%. You can adjust the scaling within the drop-down widget in the QA app, however, the default scale is defined within the Preferences dialogue. This is accessible via the *Control Panel, Tools* menu.
 
-The QA application, once launched is semi-autonomous; You can close it via the _Close_ button on the bottom right of the QA application. You can also open more than one instance of the QA application, allowing you to compare interim changes to the theme. As of version 2.3 of the theme builder, all instances of the QA application are closed automatically, when you exit the theme builder via the Control Panel.
+The QA application, once launched is semi-autonomous; You can close it via the _Close_ button on the bottom right of the QA application. You can also open more than one instance of the QA application, allowing you to compare interim changes to the theme. From version 2.3 of the theme builder onward, all instances of the QA application are closed automatically, when you exit the theme builder via the Control Panel.
 
 
 ## Tools Menu
@@ -496,8 +496,8 @@ As you can guess by the name, this is an extension of the CTkFrame widget. With 
 
 The CTkTabview widget is a composite of CTkFrame and CTkSegmentedButton. It has no properties of its own in a theme file and so inherits its defaults from these two widget types.
 
-# What's New in CTk Theme Builder 2.3
-There are several new features in 2.3:
+# What's New in CTk Theme Builder 2.4
+There are several new features in 2.4:
 
 * Improved Theme Palette management - we now transparently allow switching appearance modes, without losing palette changes. These previously had to be saved so as not to lose changes.
 * New Undo / Redo buttons, allowing individual changes to be undone or re-done.
