@@ -43,7 +43,7 @@ There are two main panels, the *Control Panel* and the *Preview Panel*. There ar
 ![CTkThemeBuilder-about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/30bf2f6b-47fe-46f0-a656-d74e7772abe9)
 
 
-The job of the *Control Panel* is to present necessary interface controls, giving you the means to create and manage the appearance of your theme. 
+The job of the *Control Panel* is to present necessary interface controls, giving you the means to create and manage the appearance of your theme. The controls comprise the main control function along the left side of the panel. The main bulk of the *Control Panel* window, is comprised of property tiles used to assign colours to the theme palette and to individual widget properties. There are also a number of buttons near the top, which allow you to select individual widget types, so that you can adjust the theme geometry properties (corner radius, border width etc) of the CustomTkinter widgets. 
 
 The *Preview Panel* appears when a theme has been opened and then remains for the duration of the session. Once opened the *Preview Panel* only closes, when you *Quit* via the *Control Panel*.
 
@@ -122,7 +122,7 @@ When you select this menu option, the QA app is launched, and renders based upon
 
 As you can see the UI Scaling has been set to 80%. You can adjust the scaling within the drop-down widget in the QA app, however, the default scale is defined within the Preferences dialogue. This is accessible via the *Control Panel, Tools* menu.
 
-The QA application, once launched is semi-autonomous; You can close it via the _Close_ button on the bottom right of the QA application. You can also open more than one instance of the QA application, allowing you to compare interim changes to the theme. From version 2.3 of the theme builder onward, all instances of the QA application are closed automatically, when you exit the theme builder via the Control Panel.
+The QA application, once launched is semi-autonomous; You can close it via the _Close_ button on the bottom right of the QA application. You can also open more than one instance of the QA application, allowing you to compare interim changes to the theme. From version 2.3 of the theme builder onward, all instances of the QA application are closed automatically, when you exit the theme builder via the _Quit_ button on the Control Panel.
 
 
 ## Tools Menu
