@@ -39,8 +39,8 @@ Version 2.3 of CTk Theme Builder was designed around CustomeTkinter 5.2.0. Any b
 ### Primary Panels
 There are two main panels, the *Control Panel* and the *Preview Panel*. There are a sections in the guide, which cover these panels as well as other dialogues.
 
-TODO:
-![CTkThemeBuilder-about.png](CTkThemeBuilder-about.png)
+![CTkThemeBuilder-about](https://github.com/avalon60/ctk_theme_builder/assets/89534395/30bf2f6b-47fe-46f0-a656-d74e7772abe9)
+
 
 The job of the *Control Panel* is to present necessary interface controls, giving you the means to create and manage the appearance of your theme. 
 
@@ -59,6 +59,10 @@ Right clicking a colour tile, on any update-able tile, will cause a floating men
 
 ![colour-picker](https://github.com/avalon60/ctk_theme_builder/assets/89534395/e5ecbb83-c875-47b7-9320-aedad20d30ef)
 
+When the colour picker appears, the initial colour will automatically reflect the colour of the tile, from which it was invoked.
+
+The appearance of the Colour Picker will vary, depending on your operating system. On Linux you will see the Tkinter, built-in colour picker, whereas for example on Windows, you will see a Windows native colour picker. 
+ 
 
 ### Appearance Modes
 If you are sufficiently acquainted with CustomTkinter, you will be aware that the themes designed for CustomTkinter allow you to switch between a Dark Mode and a Light Mode.
@@ -68,9 +72,7 @@ When working your themes, you work / see, one appearance mode of a theme, at any
 ### Concurrency
 CTk Theme Builder's control panel, communicates with the preview panel, via sockets. By default the listener port used by the preview panel, is 5051. You can only run one instance of CTk Theme Builder at a time using a given socket.  If you attempt to run two instances of CTk Theme Builder on the same computer, with the same socket, you will see a timeout message similar to the one seen here:
 
-TODO: Update image below
-
-![timeout](https://github.com/avalon60/ctk_theme_builder/assets/89534395/9d12b650-8b17-4fe8-b9f0-97bd9d363e5f)
+![timeout](https://github.com/avalon60/ctk_theme_builder/assets/89534395/9a62b01f-1993-4933-adb2-142697e255f1)
 
 You can however change the *Listener Port* in the *Preferences* dialogue. This will then allow you to run another instance of CTk Theme Builder, from a different install location, if required. It also offers you some latitude, in the event that the default port is in use, by another program.
 
@@ -85,9 +87,8 @@ The options of the File menu, bear a close correspondence to the buttons display
 
 ### The File Menu
 
-TODO:
 
-![](file-menu.png)
+![file-menu](https://github.com/avalon60/ctk_theme_builder/assets/89534395/ad7475fb-39d4-4e53-bd4e-acf3ed5dc89a)
 
 When you first start CTk Theme Builder, if you don't have a theme selected, you will find that most of the *File* menu options are disabled. They only become enabled when you start working on a theme.
 
@@ -115,8 +116,8 @@ It is strongly recommended that you take advantage of this feature. It serves as
 A key distinction here, is that the QA app does not employ any frames embedded within another frame, which is in contrast to the CTk Theme Builder preview panel. Because of this, you don't get to see the CTkFrame `top_fg_color` effects. So by using both the QA app and the preview panel, you get to see a more varied implementation of the theme, and therefore more opportunity to spot any issues.
 
 When you select this menu option, the QA app is launched, and renders based upon the current state of your work in progress theme. Make a change and re-launch the QA app and you can see the effect. You don't need to perform a Save operation of your theme, to review the effect of your changes. Here is an example screen shot:
-TODO:
-![](qa_application.png)
+
+![qa_application](https://github.com/avalon60/ctk_theme_builder/assets/89534395/8584cd7d-5f51-4e3a-b1f8-545bf6ca4cd6)
 
 As you can see the UI Scaling has been set to 80%. You can adjust the scaling within the drop-down widget in the QA app, however, the default scale is defined within the Preferences dialogue. This is accessible via the *Control Panel, Tools* menu.
 
@@ -143,8 +144,7 @@ Each of these options, are covered in their own dedicated section of the guide.
 The Preferences dialogue is accessed via the *Tools->Preferences* menu option.
 The preferences screen will appear something like this:
 
-TODO: Update preferences image
-![preferences.png](preferences.png)
+![preferences](https://github.com/avalon60/ctk_theme_builder/assets/89534395/f5e8b00b-a725-4cfe-b635-2f0ddfdb112c)
 
 When you start CTk Theme Builder for the very first time, the theme will be set to _GreyGhost_, as we see in the above image.
 
@@ -169,10 +169,9 @@ Changing this has an instant effect, once the _Save_ button is pressed. Be aware
 By default tooltips are enabled. The application is quite generous with tooltips and you might find these useful. However, if you wish you can disable these via this option.
 
 #### Confirm cascade
-The Confirm cascade switch, when enabled, causes a pop-up dialogue, whenever a Cascade colours option is selected from the floating menu of one of the Theme Palette tiles (by right clicking the tile). 
+The Confirm cascade switch, when enabled, causes a pop-up dialogue, whenever a Cascade colours option is selected from the floating menu of one of the  Theme Palette tiles (by right clicking the tile). 
 
-TODO:
-![](cascade-confirm.png)
+![cascade-confirm](https://github.com/avalon60/ctk_theme_builder/assets/89534395/60d2c903-250c-40ec-a6f0-8fb6d067c2be)
 
 The dialogue informs of the widget properties, which will be updated to the tile colour, and asks whether you wish to proceed or not. 
 
@@ -213,17 +212,11 @@ Note that you may wish to resize the _QA App_ window, when the change is made. O
 
 #### Adjust Shade Step
 This setting allows you to tune the shade step options, which are available when you right click a colour tile. The larger the value chosen, the bigger the colour shade step applied, when the *Lighten Shade/Darken Shade*options are selected.
-TODO:
 
-![shade-steps.png](shade-steps.png)
+![shade-steps](https://github.com/avalon60/ctk_theme_builder/assets/89534395/dd1add47-c160-4aaa-998a-24b8f7dd25d3)
 
 *Shade Steps* influence the behaviour demonstrated in the above image, which is taken from the *Colour Mappings* region of the *Control Panel*. This is covered later, in the *Control Panel* section. 
 
-
-When the colour picker appears, the initial colour will automatically reflect the colour of the tile, from which it was invoked.
-
-The appearance of the Colour Picker will vary, depending on your operating system. On Linux you will see the Tkinter, built-in colour picker, whereas for example on Windows, you will see a Windows native colour picker. 
- 
 #### Harmony Shade Step
 This setting allows you to tune the behaviour of the colours generated in the Colour Harmonics dialogue. The larger the selected value, the bigger the difference in consecutive shades generated to the right side of the dialogue.
 
