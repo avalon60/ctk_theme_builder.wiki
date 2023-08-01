@@ -365,7 +365,9 @@ These buttons come into play, when you make changes to any of the following:
 
 These buttons allow you to undo changes, or redo undone changes one step at a time. Note that you cannot undo/redo actions performed by either of the sync buttons. Neither can you undo actions performed by the *Flip modes*option off the *File* menu.
 
+The _Undo_ button and its File menu equivalent, only become enabled, when you make a property change, either by changing a theme palette colour, cascading a colour, from a theme palette tile, or by modifying a widget geometry. The _Redo_ button and its File menu equivalent, only become active, whilst any changes have been undone. If you save the theme or use the _Reset_ button, both _Undo_ and _Redo_ functions will be disabled until further changes are made / undone. 
 
+The _Undo_ and _Redo_ buttons, are not able to roll back or redo changes, when you use the _Sync Modes_ or Sync _Palette buttons_.
 
 #### Reset Button
 This allows you to roll back any changes to your last *Save*. When this is done, the *Preview Panel* is also flashed back to the reset state. 
