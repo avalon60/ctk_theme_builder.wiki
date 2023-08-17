@@ -124,7 +124,7 @@ As you can see the UI Scaling has been set to 80%. You can adjust the scaling wi
 
 The QA application, once launched is semi-autonomous; You can close it via the _Close_ button on the bottom right of the QA application. You can also open more than one instance of the QA application, allowing you to compare interim changes to the theme. From version 2.3 of the theme builder onward, all instances of the QA application are closed automatically, when you exit the theme builder via the _Quit_ button on the Control Panel.
 
-**The _Provenance_ option only available for themes created using CTk Theme Builder. If you need to access it for a file of different origin, you need to do a _Save As_, and edit the theme as per the new theme name.**
+**The _Provenance_ option is only available for themes created using CTk Theme Builder. If you need to access it for a file of different origin, you need to do a _Save As_, and edit the theme as per the new theme name.**
 
 
 ## Tools Menu
@@ -254,7 +254,7 @@ The tiles to the right are produced by taking the core colours, and copying them
 
 You can of course, copy one of the generated darker shades and paste it to the *Keystone Colour*, causing it to generate another set of shade variants. 
 
-**The _Colour Harmonics_ option only available for themes created using CTk Theme Builder. If you need to access it for a file of different origin, you need to do a _Save As_, and edit the theme as per the new theme name.**
+**The _Colour Harmonics_ option is only available for themes created using CTk Theme Builder. If you need to access it for a file of different origin, you need to do a _Save As_, and edit the theme as per the new theme name.**
 
 #### Method Options
 
