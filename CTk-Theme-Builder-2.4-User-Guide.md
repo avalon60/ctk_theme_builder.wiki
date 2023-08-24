@@ -110,7 +110,7 @@ The _File_ menu also includes a _Provenance_ option, which provides details of w
 #### Launch QA App
 This option becomes available when you open a theme. 
 
-The Quality Assurance (QA) application, is an enhanced version of the complex_example.py, which Tom Schimansky included as an example application, with CustomTkinter 5.1.
+The Quality Assurance (QA) application, is an enhanced version of the complex_example.py, which Tom Schimansky included as a sample application, with CustomTkinter 5.1.
 
 It is strongly recommended that you take advantage of this feature. It serves as an alternate rendering of your theme. When you think your theme is complete, or almost complete, launching this app provides the nearest thing to an acid test. 
 
