@@ -103,7 +103,7 @@ The Flip Modes function effects changes upon the currently selected theme's appe
 This option allows you to swap around the Light mode colour properties, with those defined for the Dark mode.
 
 #### Provenance
-The _File_ menu also includes a _Provenance_ option, which provides details of who created the theme, as well as other details, as we see here:
+The _File_ menu also includes a _Provenance_ option, which provides details of who created the theme, as well as other details, as we can see here:
 
 ![Provenance](https://github.com/avalon60/ctk_theme_builder/assets/89534395/2c844dcb-7479-4725-ba70-405cae9d0e4c)
 
