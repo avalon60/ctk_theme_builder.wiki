@@ -120,7 +120,7 @@ When you select this menu option, the QA app is launched, and renders based upon
 
 ![qa_application](https://github.com/avalon60/ctk_theme_builder/assets/89534395/8584cd7d-5f51-4e3a-b1f8-545bf6ca4cd6)
 
-As you can see the UI Scaling has been set to 80%. You can adjust the scaling within the drop-down widget in the QA app, however, the default scale is defined within the Preferences dialogue. This is accessible via the *Control Panel, Tools* menu.
+The UI Scaling is set by default to 80%. The scale can be modified within the Preferences dialogue. This is accessible via the *Control Panel, Tools* menu.
 
 The QA application, once launched is semi-autonomous; You can close it via the _Close_ button on the bottom right of the QA application. You can also open more than one instance of the QA application, allowing you to compare interim changes to the theme. From version 2.3 of the theme builder onward, all instances of the QA application are closed automatically, when you exit the theme builder via the _Quit_ button on the Control Panel.
 
