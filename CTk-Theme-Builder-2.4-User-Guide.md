@@ -506,7 +506,7 @@ The CTkTabview widget is a composite of CTkFrame and CTkSegmentedButton. It has 
 There are several new features in 2.4:
 
 * New Undo / Redo buttons, allowing individual changes to be undone or re-done.
-* Improved Theme Palette management - we now transparently allow switching appearance modes, without losing palette changes. These previously had to be saved so as not to lose changes.
+* Improved Theme Palette management - we now transparently allow switching appearance modes, without losing palette changes. These previously had to be saved, before switching modes, so as not to lose changes.
 * The ability to adjust the network port, on which CTk Theme builder, controls the Preview Panel.
 * When deleting a theme, CTk Theme Builder, now greys out colours in the Preview Panel.
 
