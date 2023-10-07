@@ -45,7 +45,7 @@ In the examples here, we assume we are installing CTk Theme Builder 2.4.
 
 #### Windows Example
 
-Here we assume that the apps and temp directories donn't already exist, and that we have opened a terminal window:
+Here we assume that the _apps _and _temp _directories don't already exist, and that we have opened a terminal window:
 
 c:
 mkdir apps
@@ -53,9 +53,9 @@ mkdir temp
 
 If either or both of these already exists, then ignore the respective mkdir command.
 
-Now download the install package to the C:\temp folder. Once done, then:
+Next we download the installation package to the C:\temp folder, and extract the `theme_builder_setup.py` file from the ZIP file, into the C:\temp folder. Once done, then open a command window and type:
 
-py -p c:\temp\ctk_theme_builder-2.4.0.zip -i c:\apps
+`py c:\temp\theme_builder_setup.py -p c:\temp\ctk_theme_builder-2.4.0.zip -i c:\apps`
 
 Once successfully completed, you should find a ctk\_theme\_builder folder has been created inside the c:\apps folder. This in turn should have a ctk_theme_builder.bat file, used to launch the theme builder app.
 
@@ -67,7 +67,7 @@ Having extracted the theme\_builder\_setup.py file from the ZIP file, into the /
 
 `python /tmp/theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.4.0.zip`
 
-If one doesn't already exist, this will cause a ctk\_theme\_builder directory to be created, below the utilities folder. The ZIP file will be unpacked to the folder and the application will be set up into an executable state. 
+If one doesn't already exist, this will cause a _ctk\_theme\_builder_ directory to be created, below the utilities folder. The ZIP file will be unpacked to the folder and the application will be set up into an executable state. 
 
   If there is already an installation of ctk\_theme\_builder, below the specified installation location, theme\_builder\_setup.py will attempt an upgrade.   
   
