@@ -57,7 +57,7 @@ Next we download the installation package to the C:\temp folder, and extract the
 
 > `py c:\temp\theme_builder_setup.py -p c:\temp\ctk_theme_builder-2.4.0.zip -i c:\apps`
 
-Once successfully completed, you should find a ctk\_theme\_builder folder has been created inside the c:\apps folder. This in turn should have a ctk_theme_builder.bat file, used to launch the theme builder app.
+Once successfully completed, you should find a ctk\_theme\_builder folder has been created inside the c:\apps folder. 
 
 #### Linux Example
 
