@@ -47,8 +47,8 @@ In the examples here, we assume we are installing CTk Theme Builder 2.4.
 
 Here we assume that the "apps" and "temp" directories don't already exist, and that we have opened a terminal window. We then enter the commands:
 
-`c:
-mkdir apps
+`c:  
+mkdir apps  
 mkdir temp`
 
 If either or both of these already exists, then ignore the respective mkdir command.
