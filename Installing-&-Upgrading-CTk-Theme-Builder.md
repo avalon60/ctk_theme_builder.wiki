@@ -43,7 +43,7 @@ For Linux, you can open a Terminal. This is often available as a menu option, bu
 
 In the examples here, we assume we are installing CTk Theme Builder 2.4.
 
-Windows Example:
+#### Windows Example
 
 Here we assume that the apps and temp directories donn't already exist, and that we have opened a terminal window:
 
@@ -59,13 +59,13 @@ py -p c:\temp\ctk_theme_builder-2.4.0.zip -i c:\apps
 
 Once successfully completed, you should find a ctk\_theme\_builder folder has been created inside the c:\apps folder. This in turn should have a ctk_theme_builder.bat file, used to launch the theme builder app.
 
-Linux Example:
+#### Linux Example
 
-Here we are in a Linux environment, and we already have a /home/clive/utilities folder and that the install package is downloaded to /tmp. As with windows, you need to open a terminal window, to get a command prompt. In this case we type:
+Here we are in a Linux environment, and we assume that we already have a /home/clive/utilities folder and that the install package is downloaded to /tmp. As with windows, you need to open a terminal window, to get a command prompt. 
 
-`python theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.4.0.zip`
+Having extracted the theme\_builder\_setup.py file from the ZIP file, into the /tmp folder, we type:
 
-In the example, the utilities folder, is just an arbitrary parent folder location, which, as indicated previously, must be created in advance.
+`python /tmp/theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.4.0.zip`
 
 If one doesn't already exist, this will cause a ctk\_theme\_builder directory to be created, below the utilities folder. The ZIP file will be unpacked to the folder and the application will be set up into an executable state. 
 
