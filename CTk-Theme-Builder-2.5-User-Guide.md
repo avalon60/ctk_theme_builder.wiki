@@ -147,7 +147,7 @@ Each of these options, are covered in their own dedicated section of the guide.
 The Preferences dialogue is accessed via the *Tools->Preferences* menu option.
 The preferences screen will appear something like this:
 
-![preferences](https://github.com/avalon60/ctk_theme_builder/assets/89534395/f5e8b00b-a725-4cfe-b635-2f0ddfdb112c)
+![image](https://github.com/avalon60/ctk_theme_builder/assets/89534395/4d332851-41cb-497d-9095-4940abd82e9a)
 
 When you start CTk Theme Builder for the very first time, the theme will be set to _GreyGhost_, as we see in the above image.
 
