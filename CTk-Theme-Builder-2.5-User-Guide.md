@@ -515,9 +515,12 @@ The CTkTabview widget is a composite of CTkFrame and CTkSegmentedButton. It has 
 
 # What's New in CTk Theme Builder 2.5
 
-Logging implemented to CTk Theme Builder application;
-Improvements to the installation routines (including installation log).
+* Logging implemented to CTk Theme Builder application;
+* Improvements to the installation routines (including installation log).
 
+These are provided to assist in troubleshooting issues.
+
+See the _Preferences_ section for further details.
 
 ### Fixes
 
