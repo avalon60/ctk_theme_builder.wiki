@@ -53,7 +53,7 @@ Here we assume that the "apps" and "temp" directories don't already exist, and t
 
 If either or both of these already exists, then ignore the respective mkdir command.
 
-Next we download the installation package to the C:\temp folder, and extract the `theme_builder_setup.py` file from the ZIP file, into the C:\temp folder. Once done, then open a command window and type:
+Next we download the installation package to the C:\temp folder, and extract the `theme_builder_setup.py` file from the ZIP file, into the C:\temp folder. Once done, we then open a command window and type:
 
 > `py c:\temp\theme_builder_setup.py -p c:\temp\ctk_theme_builder-2.4.0.zip -i c:\apps`
 
