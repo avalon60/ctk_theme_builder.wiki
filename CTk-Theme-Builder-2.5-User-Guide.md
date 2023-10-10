@@ -192,7 +192,7 @@ A runtime log is written to the ctk\_theme\_builder/log directory.
 #### Logging Level
 This effects the level of detail written, during logging, based on a choice of a  number of different levels. Selecting a log level further down the drop-down list, causes less log detail to be written. To assist in trouble shooting a problem, you should temporarily set this to *Debug* or *Trace*. 
 
-Generally you should  have this set to *Info*, or one of the choices further down the list.
+Generally you should  have this set to *Info*, or one of the choices further down the list, although in general, it is advidable not to set the logging level selection, to options listed below the *Warning* entry.
 
 
 
@@ -256,9 +256,7 @@ The *Colour Harmonics* panel, is accessed via the *Tools* menu, and only becomes
 
 The idea behind it, is that you can generate colours, around which you can base a new theme.
 
-
 ![harmonics](https://github.com/avalon60/ctk_theme_builder/assets/89534395/26160748-c1c9-4d6c-9829-715522932459)
-
 
 Amongst other functions, right clicking the *Keystone Colour* tile, presents a *Paste* option, allowing you to seed a hex colour code, which is then used to generate complementary colours. The core generated colours are rendered below the Keystone Colour* on the left. 
 
