@@ -192,7 +192,7 @@ A runtime log is written to the ctk\_theme\_builder/log directory.
 #### Logging Level
 This effects the level of detail written, during logging, based on a choice of a  number of different levels. Selecting a log level further down the drop-down list, causes less log detail to be written. To assist in trouble shooting a problem, you should temporarily set this to *Debug* or *Trace*. 
 
-Generally you should  have this set to *Info*, or one of the choices further down the list, although in general, it is advidable not to set the logging level selection, to options listed below the *Warning* entry.
+Generally you should  have this set to *Info*, or one of the choices further down the list, although in general, it is advisable to **not** set the logging level selection, to options listed below the *Warning* entry.
 
 
 
