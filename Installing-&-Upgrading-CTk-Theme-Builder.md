@@ -59,6 +59,8 @@ Next we download the installation package to the C:\temp folder, and extract the
 
 Once successfully completed, you should find a ctk\_theme\_builder folder has been created inside the c:\apps folder. In addition, for version 2.5 of CTk Theme Builder, and later, you should find a log of the installation, within the ctk_theme_builder directory.
 
+NOTE: If you geta "file not found error", please ensure that you are using a full path-name to the file.
+
 #### Linux Example
 
 Here we are in a Linux environment, and we assume that we already have a /home/clive/utilities folder and that the install package is downloaded to /tmp. As with windows, you need to open a terminal window, to get a command prompt. 
@@ -67,7 +69,7 @@ Having extracted the theme\_builder\_setup.py file from the ZIP file, into the /
 
 > `python /tmp/theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.5.0.zip`
 
-NOTE: If you geta "file not found error", please ensure that you are using a full pathname to the file.
+NOTE: If you geta "file not found error", please ensure that you are using a full path-name to the file.
 
 If one doesn't already exist, this will cause a _ctk\_theme\_builder_ directory to be created, below the utilities folder. The ZIP file will be unpacked to the folder and the application will be set up into an executable state. 
 
