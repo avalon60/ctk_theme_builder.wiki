@@ -82,10 +82,16 @@ There are a number of options, for launching CTk Theme Builder, and these vary s
 
 For example, if you had installed CTk Theme Builder in a ``/u01/utilities/ctk_theme_builder`folder, then you could launch, using the following:-  
   
-Linux/MacOS example:  
+Linux example:  
 
 `/u01/utilities/ctk_theme_builder/ctk_theme_builder`
-  
+ 
+MacOS example:
+
+`~/ctk_theme_builder/ctk_theme_builder`
+ 
+This assumes that CTk Theme Builder is installed to you home directory. You could install to /Applications, however, this won't result in the application being visible via launchpad.
+
 Windows example:  
 
 `C:\utilities\ctk_theme_builder\ctk_theme_builder`
