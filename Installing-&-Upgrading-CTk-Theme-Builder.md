@@ -111,7 +111,7 @@ $HOME/ctk_theme_builder/ctk_theme_builder.sh
 
 If you need to install Python, the simplest way is to use Homebrew. Here is an example:
 
-'''
+```
 brew install python
 brew install python-tk
 ```
