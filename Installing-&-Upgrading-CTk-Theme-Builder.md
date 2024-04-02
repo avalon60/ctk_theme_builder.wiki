@@ -1,3 +1,7 @@
+## Disclaimer
+
+These instructions are provided for informational purposes only. While I have made every effort to ensure their accuracy, I cannot guarantee that they will work flawlessly in all environments.
+
 # Requirements
 
 You must have Python installed. The recommended version of Python is 3.10 or 3.11 (see *) , although anything above Python 3.8 should suffice. 
@@ -23,9 +27,6 @@ Please ensure that you have ensurepip installed. This can be installed via the c
 apt install python3.10-venv
 ```
 
-## Disclaimer
-
-These instructions are provided for informational purposes only. While I have made every effort to ensure their accuracy, I cannot guarantee that they will work flawlessly in all environments.
 
 ## Installation
 
