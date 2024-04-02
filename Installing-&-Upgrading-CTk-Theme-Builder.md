@@ -87,7 +87,7 @@ For MacOS users, the process is similar, except you should omit the -i flag. Thi
 
 Assuming you have clicked the link and downloaded the file, then it should appear in your current login user's downloads directory. That being the case, and assuming for example, that the downloaded file name is of the form _ctk_theme_builder-x.y.z.zip_, where the _x.y.z_ represents the downloaded version, we would open a Terminal window and enter the commands:
 
-`cd $HOME/Downloads
+```cd $HOME/Downloads
 
 unzip -j ctk_theme_builder-x.y.z.zip ctk_theme_builder/theme_builder_setup.py
 
@@ -95,7 +95,7 @@ python3 theme_builder_setup.py  -p $HOME/Downloads/ctk_theme_builder-x.y.z.zip`
 
 This should result in CTk Theme Builder being installed in your home directory, where you can launch it using the command:
 
-`$HOME/ctk_theme_builder/ctk_theme_builder.sh`
+`$HOME/ctk_theme_builder/ctk_theme_builder.sh```
 
 If you need to install Python, the simplest way is to use Homebrew. Here is an example:
 
