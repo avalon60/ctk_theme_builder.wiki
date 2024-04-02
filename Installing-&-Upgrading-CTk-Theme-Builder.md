@@ -77,8 +77,19 @@ If one doesn't already exist, this will cause a _ctk\_theme\_builder_ directory 
   
   If the installation is already at the same version as that contained in the ZIP archive, the theme\_builder\_setup.py will run in a "fix" mode. For example if you have accidentally removed your venv folder, it will fix it.
 
+#### MacOS Example
 
-For MacOS users, the process is similar, except you should omit the -i flag. This will result in CTk Theme Builder being installed under your home directory.
+For MacOS users, the process is similar, except you should omit the -i flag. This will result in CTk Theme Builder being installed under your home directory. Assuming you have clicked the link and downloaded the file, then it should appear in your current login user's Download directory. That being the case, and assuming for example, that the downloaded file name is of the form _ctk_theme_builder-x.y.z.zip_, where the _x.y.z_ represents the downloaded version, we would open a Terminal window and enter the commands:
+
+```cd $HOME/Downloads
+
+unzip -j ctk_theme_builder-3.0.1.zip ctk_theme_builder/theme_builder_setup.py
+
+python3 theme_builder_setup.py  -p $HOME/Downloads/ctk_theme_builder-3.0.1.zip```
+
+This should resiult in CTk Theme Builder being installed in your home directory, where you can launch it using the command:
+
+`$HOME/ctk_theme_builder/ctk_theme_builder.sh`
   
 # Launching CTk Theme Builder
 There are a number of options, for launching CTk Theme Builder, and these vary slightly depending on the operating system. One common method for them all is to launch using the *ctk\_theme\_builder* command. The most basic way is to open a CMD/Terminal window and type in a command. 
