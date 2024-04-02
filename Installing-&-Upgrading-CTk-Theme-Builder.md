@@ -13,7 +13,9 @@ You will require around 160MB of disk space.
 For Ubuntu based distros (e.g. Linux Mint, Elementary OS, Zorin OS...), ,
 Please ensure that you have ensurepip installed. This can be installed via the command:
 
-`apt install python3.10-venv`
+```
+apt install python3.10-venv
+```
 
 ## Disclaimer
 
@@ -28,7 +30,9 @@ The <i>theme\_builder\_setup.py</i> utility expects a parent directory to be sup
 
 To obtain a list of options, run the command:  
   
-  `python theme_builder_setup.py -h`
+```
+python theme_builder_setup.py -h
+```
   
 Note that with some Python installations, you may need to run the above command with *python3*, instead of *python*.
 
@@ -59,7 +63,9 @@ If either or both of these already exists, then ignore the respective mkdir comm
 
 Next we download the installation package to the C:\temp folder, and extract the `theme_builder_setup.py` file from the ZIP file, into the C:\temp folder. Once done, we then open a command window and type:
 
-> `py c:\temp\theme_builder_setup.py -p c:\temp\ctk_theme_builder-2.5.0.zip -i c:\apps`
+```
+py c:\temp\theme_builder_setup.py -p c:\temp\ctk_theme_builder-2.5.0.zip -i c:\apps
+```
 
 Once successfully completed, you should find a ctk\_theme\_builder folder has been created inside the c:\apps folder. In addition, for version 2.5 of CTk Theme Builder, and later, you should find a log of the installation, within the ctk_theme_builder directory.
 
@@ -71,7 +77,9 @@ Here we are in a Linux environment, and we assume that we already have a /home/c
 
 Having extracted the theme\_builder\_setup.py file from the ZIP file, into the /tmp folder, we type:
 
-> `python /tmp/theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.5.0.zip`
+```
+python /tmp/theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.5.0.zip
+```
 
 NOTE: If you get a "file not found error", please ensure that you are using a full path-name to the file.
 
@@ -97,7 +105,9 @@ python3 theme_builder_setup.py  -p $HOME/Downloads/ctk_theme_builder-x.y.z.zip
 
 This should result in CTk Theme Builder being installed in your home directory, where you can launch it using the command:
 
-`$HOME/ctk_theme_builder/ctk_theme_builder.sh`
+```
+$HOME/ctk_theme_builder/ctk_theme_builder.sh
+```
 
 If you need to install Python, the simplest way is to use Homebrew. Here is an example:
 
@@ -119,17 +129,23 @@ Linux example:
  
 MacOS example:
 
-`~/ctk_theme_builder/ctk_theme_builder`
+```
+~/ctk_theme_builder/ctk_theme_builder
+```
 
 Alternatively:
 
-`$HOME/ctk_theme_builder/ctk_theme_builder`
+```
+$HOME/ctk_theme_builder/ctk_theme_builder
+```
  
 This assumes that CTk Theme Builder is installed to you home directory. You could install to /Applications, however, this won't result in the application being visible via launchpad.
 
 Windows example:  
 
-`C:\utilities\ctk_theme_builder\ctk_theme_builder`
+```
+C:\utilities\ctk_theme_builder\ctk_theme_builder
+```
 
 On Windows, the above should cause the *ctk\_theme\_builder.bat* file, located in the CTk Theme builder application home directory to be executed. 
 
