@@ -4,7 +4,13 @@ You must have Python installed. The recommended version of Python is 3.10 or 3.1
 
 \* Python 3.11 is supported for CTk Theme Builder 2.3 and above.
 
-The application has been tested on Linux Mint, Windows 10/11, as well as MacOS Sonoma.
+The application has been tested on:
+
+* Linux Mint 21.1;
+* Linux Mint 21.3;
+* Windows 10;
+* Windows 11;
+* MacOS Sonoma.
 
 You will require around 160MB of disk space.
 
