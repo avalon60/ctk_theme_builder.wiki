@@ -91,11 +91,11 @@ Assuming you have clicked the link and downloaded the file, then it should appea
 
 unzip -j ctk_theme_builder-x.y.z.zip ctk_theme_builder/theme_builder_setup.py
 
-python3 theme_builder_setup.py  -p $HOME/Downloads/ctk_theme_builder-x.y.z.zip`
+python3 theme_builder_setup.py  -p $HOME/Downloads/ctk_theme_builder-x.y.z.zip```
 
 This should result in CTk Theme Builder being installed in your home directory, where you can launch it using the command:
 
-`$HOME/ctk_theme_builder/ctk_theme_builder.sh```
+`$HOME/ctk_theme_builder/ctk_theme_builder.sh`
 
 If you need to install Python, the simplest way is to use Homebrew. Here is an example:
 
