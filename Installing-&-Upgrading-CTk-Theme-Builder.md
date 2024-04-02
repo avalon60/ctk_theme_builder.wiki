@@ -79,17 +79,28 @@ If one doesn't already exist, this will cause a _ctk\_theme\_builder_ directory 
 
 #### MacOS Example
 
-For MacOS users, the process is similar, except you should omit the -i flag. This will result in CTk Theme Builder being installed under your home directory. Assuming you have clicked the link and downloaded the file, then it should appear in your current login user's Download directory. That being the case, and assuming for example, that the downloaded file name is of the form _ctk_theme_builder-x.y.z.zip_, where the _x.y.z_ represents the downloaded version, we would open a Terminal window and enter the commands:
+For MacOS users, the process is similar, except you should omit the -i flag. This will result in CTk Theme Builder being installed under your home directory.
+
+Assuming you have clicked the link and downloaded the file, then it should appear in your current login user's downloads directory. That being the case, and assuming for example, that the downloaded file name is of the form _ctk_theme_builder-x.y.z.zip_, where the _x.y.z_ represents the downloaded version, we would open a Terminal window and enter the commands:
 
 ```cd $HOME/Downloads
 
-unzip -j ctk_theme_builder-3.0.1.zip ctk_theme_builder/theme_builder_setup.py
+unzip -j ctk_theme_builder-x.y.z.zip ctk_theme_builder/theme_builder_setup.py
 
-python3 theme_builder_setup.py  -p $HOME/Downloads/ctk_theme_builder-3.0.1.zip```
+python3 theme_builder_setup.py  -p $HOME/Downloads/ctk_theme_builder-x.y.z.zip```
 
 This should resiult in CTk Theme Builder being installed in your home directory, where you can launch it using the command:
 
 `$HOME/ctk_theme_builder/ctk_theme_builder.sh`
+
+If you need to install Python, the recommended way is to use Homebrew. Here is an example:
+
+```
+brew install python
+brew install python-tk
+```
+
+Note that the above commands will install the latest version of Python available via Homebrew. If you want to install an earlier version, then you can list the versions using the `brew search python` command. You can install a specific version using `brew install python@x.y.z`. For example: `brew install python@3.10.8`.
   
 # Launching CTk Theme Builder
 There are a number of options, for launching CTk Theme Builder, and these vary slightly depending on the operating system. One common method for them all is to launch using the *ctk\_theme\_builder* command. The most basic way is to open a CMD/Terminal window and type in a command. 
