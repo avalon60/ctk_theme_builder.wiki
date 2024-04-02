@@ -15,7 +15,7 @@ Please ensure that you have ensurepip installed. This can be installed via the c
 
 `apt install python3.10-venv`
 
-### Disclaimer
+## Disclaimer
 
 These instructions are provided for informational purposes only. While I have made every effort to ensure their accuracy, I cannot guarantee that they will work flawlessly in all environments.
 
