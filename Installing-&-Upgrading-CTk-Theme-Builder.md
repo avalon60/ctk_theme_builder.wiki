@@ -4,7 +4,7 @@ These instructions are provided for informational purposes only. While I have ma
 
 # Requirements
 
-You must have Python installed. The recommended version of Python is 3.10 or 3.11 (see *) , although anything above Python 3.8 should suffice. 
+You must have Python installed. The recommended version of Python is 3.10 or 3.11 (see *).
 
 \* Python 3.11 is supported for CTk Theme Builder 2.3 and above.
 
