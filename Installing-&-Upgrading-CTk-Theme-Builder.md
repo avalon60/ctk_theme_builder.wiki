@@ -4,9 +4,13 @@ These instructions are provided for informational purposes only. While I have ma
 
 # Requirements
 
-You must have Python installed. The recommended version of Python is 3.10 or 3.11 (see *).
+You must have Python installed. Tested versions include:
 
-\* Python 3.11 is supported for CTk Theme Builder 2.3 and above.
+* Python 3.10;
+* Python 3.11;
+* Python 3.12.
+
+Python 3.8 and 3.9 will **possibly** be OK, but limited help can be provided for any isses.
 
 The application has been tested on:
 
