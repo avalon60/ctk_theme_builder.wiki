@@ -18,7 +18,7 @@ The application has been tested on:
 * Linux Mint 21.3;
 * Windows 10;
 * Windows 11;
-* MacOS Sonoma.
+* MacOS Sonoma (Intel).
 
 You will require around 160MB of disk space.
 
