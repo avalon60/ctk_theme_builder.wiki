@@ -61,6 +61,8 @@ For Linux, you can open a Terminal. This is often available as a menu option, bu
 
 In the examples here, we assume we are installing CTk Theme Builder 3.1.0.
 
+**NOTE: If you have an old version of the theme\_builder\_setup.py file sitting on your hard drive, it is important that you discard it and extract the latest version.**
+
 #### Windows Example
 
 Here we assume that the "apps" and "temp" directories don't already exist, and that we have opened a terminal window. We then enter the commands:
