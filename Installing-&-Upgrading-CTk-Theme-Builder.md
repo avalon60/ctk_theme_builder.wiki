@@ -24,8 +24,7 @@ You will require around 160MB of disk space.
 
 ## Ubuntu Based Linux Distributions
 
-For Ubuntu based distros (e.g. Linux Mint, Elementary OS, Zorin OS...), ,
-Please ensure that you have ensurepip installed. This can be installed via the command:
+For Ubuntu based distros (e.g. Linux Mint, Elementary OS, Zorin OS...), please ensure that you have ensurepip installed. This can be installed via the command:
 
 ```
 apt install python3.10-venv
