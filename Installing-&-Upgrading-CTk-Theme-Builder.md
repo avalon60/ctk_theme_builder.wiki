@@ -48,7 +48,7 @@ Note that with some Python installations, you may need to run the above command 
 
 ## ZIP Packages
 
-To obtain a ZIP package, look at the available releases of CTk Theme Builder, on the GitHub project page. The installable archives start with "ctk\_theme\_builder-", followed by the version, and ending with .zip. For example: <i>ctk\_theme\_builder-2.5.0.zip`</i>
+To obtain a ZIP package, look at the available releases of CTk Theme Builder, on the GitHub project page. The installable archives start with "ctk\_theme\_builder-", followed by the version, and ending with .zip. For example: <i>ctk\_theme\_builder-3.1.0.zip`</i>
 
 Install using the following steps:  
   
@@ -59,7 +59,7 @@ You need a command window to run the setup utility. On windows, you should be ab
 
 For Linux, you can open a Terminal. This is often available as a menu option, but if not, you may need to Google the subject for your specific Linux distribution. 
 
-In the examples here, we assume we are installing CTk Theme Builder 2.5.0.
+In the examples here, we assume we are installing CTk Theme Builder 3.1.0.
 
 #### Windows Example
 
@@ -74,7 +74,7 @@ If either or both of these already exists, then ignore the respective mkdir comm
 Next we download the installation package to the C:\temp folder, and extract the `theme_builder_setup.py` file from the ZIP file, into the C:\temp folder. Once done, we then open a command window and type:
 
 ```
-py c:\temp\theme_builder_setup.py -p c:\temp\ctk_theme_builder-2.5.0.zip -i c:\apps
+py c:\temp\theme_builder_setup.py -p c:\temp\ctk_theme_builder-3.1.0.zip -i c:\apps
 ```
 
 Once successfully completed, you should find a ctk\_theme\_builder folder has been created inside the c:\apps folder. In addition, for version 2.5 of CTk Theme Builder, and later, you should find a log of the installation, within the ctk_theme_builder directory.
@@ -88,7 +88,7 @@ Here we are in a Linux environment, and we assume that we already have a /home/c
 Having extracted the theme\_builder\_setup.py file from the ZIP file, into the /tmp folder, we type:
 
 ```
-python /tmp/theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-2.5.0.zip
+python /tmp/theme_builder_setup.py -i /home/clive/utilities -p /tmp/ctk_theme_builder-3.1.0.zip
 ```
 
 NOTE: If you get a "file not found error", please ensure that you are using a full path-name to the file.However, this should no longer be required on releases later than 3.1.0.
